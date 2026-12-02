@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 years since Rosetta: an online exhibition | Paris Zachariadis</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#F6EFE3">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Paris Zachariadis">
+    <meta property="og:title" content="10 years since Rosetta: an online exhibition | Paris Zachariadis">
+    <meta property="og:description" content="Case study: designing and building '10 years since Rosetta', an official ESA online exhibition of the human side of the Rosetta mission, as a single-page WordPress site.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://pariszach.github.io/esa-rosetta.html">
+    <meta property="og:url" content="https://pariszach.github.io/esa-rosetta.html">
+    <meta property="og:image" content="https://pariszach.github.io/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="https://pariszach.github.io/og-image.png">
+    <meta name="description" content="Case study: designing and building '10 years since Rosetta', an official ESA online exhibition of the human side of the Rosetta mission, as a single-page WordPress site.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="tailwind.css">
+    <script src="portfolio-game.js" defer></script>
+    <script src="site.js" defer></script>
+</head>
+<body class="bg-canvas text-ink-soft">
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-canvas border-b border-line">
+        <div class="site-container flex items-center justify-between h-16">
+            <a href="index.html" class="font-heading font-medium text-ink text-xl no-underline hover:text-accent-deep transition">Paris Zachariadis</a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="text-ink-soft hover:text-ink transition">Home</a>
+                <a href="about.html" class="text-ink-soft hover:text-ink transition">About</a>
+                <a href="resume.html" class="text-ink-soft hover:text-ink transition">Resume</a>
+                <a href="index.html#contact" class="text-ink-soft hover:text-ink transition">Contact</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-ink-soft hover:text-ink hover:bg-soft transition-colors" aria-label="Toggle menu" aria-controls="mobile-menu" aria-expanded="false">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-canvas border-t border-line">
+            <div class="px-4 py-3 space-y-2">
+                <a href="index.html" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">About</a>
+                <a href="resume.html" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">Resume</a>
+                <a href="index.html#contact" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="section bg-surface">
+        <div class="site-container">
+            <a href="index.html#case-studies" class="inline-block mb-8 text-sm no-underline hover:underline">&larr; All case studies</a>
+            <div class="mb-12">
+                <div class="flex flex-wrap gap-2 mb-5">
+                    <span class="tag">Web design</span>
+                    <span class="tag">Online exhibition</span>
+                    <span class="tag">WordPress</span>
+                </div>
+                <h1 class="text-4xl md:text-5xl leading-tight font-heading font-medium text-ink mb-6">10 years since Rosetta</h1>
+                <p class="text-lg text-ink-soft prose-measure mb-8">An online exhibition of the human side of Rosetta&rsquo;s impact: personal stories from the people the mission touched, published on the European Space Agency&rsquo;s blogs site.</p>
+                <a href="https://blogs.esa.int/10-years-since-rosetta/" target="_blank" rel="noopener noreferrer" class="btn">Visit the live exhibition<span class="sr-only"> (opens in a new tab)</span> &rarr;</a>
+            </div>
+            <div data-reveal>
+                <div class="overflow-hidden rounded-lg border border-line bg-black shadow-lg">
+                    <img src="public/images/esa-rosetta/Hero1.png" alt="The header of the exhibition page: the title '10 years since Rosetta' over a close-up of the comet's surface, with the line 'An online exhibition of the human side of Rosetta's impact'" width="1303" height="381" class="block w-full h-auto">
+                </div>
+            </div>
+
+            <!-- Summary -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-14 pt-10 border-t border-line">
+                <div class="text-sm">
+                    <span class="text-ink-faint block mb-1">Commission</span>
+                    <span class="text-ink">Official ESA project, for my current employer</span>
+                </div>
+                <div class="text-sm">
+                    <span class="text-ink-faint block mb-1">My role</span>
+                    <span class="text-ink">UX designer and web developer</span>
+                </div>
+                <div class="text-sm">
+                    <span class="text-ink-faint block mb-1">Timeline</span>
+                    <span class="text-ink">30 days<span class="block text-ink-soft">1 December 2025 &ndash; 1 January 2026</span></span>
+                </div>
+                <div class="text-sm">
+                    <span class="text-ink-faint block mb-1">Tools</span>
+                    <span class="text-ink">WordPress</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Context -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Context</p>
+            <div class="grid md:grid-cols-5 gap-10 lg:gap-16">
+                <div class="md:col-span-3 prose-measure space-y-4">
+                    <p class="text-ink-soft">Rosetta was a landmark European Space Agency mission. Launched on 2 March 2004, it became the first spacecraft to rendezvous with and orbit a comet, Comet 67P/Churyumov&ndash;Gerasimenko, and it deployed the Philae lander to the comet&rsquo;s surface. The mission reached the comet in 2014 and ended on 30 September 2016 with a controlled descent onto it.</p>
+                    <p class="text-ink-soft">Ten years after the comet rendezvous, ESA wanted to look back at the mission through the people it affected, not only through its science.</p>
+                </div>
+                <div class="md:col-span-2">
+                    <h3 class="text-lg font-heading font-medium text-ink mb-4">Mission timeline</h3>
+                    <ul class="divide-y divide-line border-y border-line text-sm">
+                        <li class="flex justify-between gap-4 py-3"><span class="text-ink">Launch</span><span class="text-ink-soft">2 March 2004</span></li>
+                        <li class="flex justify-between gap-4 py-3"><span class="text-ink">Reached comet 67P</span><span class="text-ink-soft">2014</span></li>
+                        <li class="flex justify-between gap-4 py-3"><span class="text-ink">Mission end</span><span class="text-ink-soft">30 September 2016</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Goal and my role -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="card" data-reveal>
+                    <p class="text-accent-deep font-semibold mb-3 text-sm uppercase tracking-wide">The goal</p>
+                    <p class="text-ink-soft">Showcase the experiences of the people connected to Rosetta, and present them like a blog within the main ESA website. The page gathers their personal stories and asks what the mission meant to them.</p>
+                </div>
+                <div class="card" data-reveal>
+                    <p class="text-accent-deep font-semibold mb-3 text-sm uppercase tracking-wide">My role</p>
+                    <p class="text-ink-soft">I gathered and highlighted these stories and created the web page that shows what people felt and experienced during those years, and what they think and feel about the mission today. I was both the UX designer and the web developer, and I built it in WordPress.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Process</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-8">From personal stories to one page</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="card" data-reveal>
+                    <p class="font-heading text-3xl text-accent-deep mb-3">01</p>
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Gather the stories</h3>
+                    <p class="text-ink-soft text-sm">The research was done mostly with editors. They helped me organise and edit the text, while I managed all of it on a single web page. I also conducted five interviews with stakeholders.</p>
+                </div>
+                <div class="card" data-reveal>
+                    <p class="font-heading text-3xl text-accent-deep mb-3">02</p>
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Set the tone</h3>
+                    <p class="text-ink-soft text-sm">I wanted the storytelling to be emotional and positive, to match how almost every stakeholder who experienced or followed Rosetta felt about it.</p>
+                </div>
+                <div class="card" data-reveal>
+                    <p class="font-heading text-3xl text-accent-deep mb-3">03</p>
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Keep it simple</h3>
+                    <p class="text-ink-soft text-sm">A simple, interactive single page that holds the emotions and thoughts of these people, with a few images that lift it visually.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The exhibition -->
+    <section id="exhibition" class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">The exhibition</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-8">One page, many voices</h2>
+            <div class="grid md:grid-cols-2 gap-10 lg:gap-16 mb-12">
+                <div class="prose-measure space-y-4">
+                    <p class="text-ink-soft">The page opens with a grid of story cards. Each card has a title and a link to the full story, which expands in place and can be collapsed again, so visitors open only the stories they want to read.</p>
+                    <p class="text-ink-soft">The exhibition holds 22 personal stories from people of many backgrounds: students, artists, illustrators, engineers and a stamp collector, among others. Each story reflects on two moments: how Rosetta touched them in 2014, and how the mission shaped their life in 2024. The editors set this structure, since the stories were theirs to frame.</p>
+                </div>
+                <ul class="space-y-4">
+                    <li class="card" data-reveal>
+                        <p class="text-ink font-medium mb-1">A single page</p>
+                        <p class="text-ink-soft text-sm">Everything lives on one page, so visitors can move between stories without leaving the exhibition.</p>
+                    </li>
+                    <li class="card" data-reveal>
+                        <p class="text-ink font-medium mb-1">Real voices, real images</p>
+                        <p class="text-ink-soft text-sm">Contributors&rsquo; photos, artwork and mission images accompany the words.</p>
+                    </li>
+                </ul>
+            </div>
+            <div class="grid md:grid-cols-5 gap-8 items-start">
+                <figure class="md:col-span-3" data-reveal>
+                    <div class="overflow-hidden rounded-lg border border-line bg-black shadow-md">
+                        <img src="public/images/esa-rosetta/Page1.png" alt="A grid of story cards showing contributors' photos and artwork, including a launch, a comet trajectory and illustrations" width="1111" height="840" loading="lazy" class="block w-full h-auto">
+                    </div>
+                    <figcaption class="mt-3 text-sm text-ink-faint">The story grid: contributors&rsquo; photos, artwork and mission images lead into each story.</figcaption>
+                </figure>
+                <figure class="md:col-span-2" data-reveal>
+                    <div class="overflow-hidden rounded-lg border border-line bg-black shadow-md">
+                        <img src="public/images/esa-rosetta/Page2.png" alt="An opened story: the contributor's name and story title, two questions about 2014 and 2024 with answers, and an illustration" width="665" height="910" loading="lazy" class="block w-full h-auto">
+                    </div>
+                    <figcaption class="mt-3 text-sm text-ink-faint">An opened story, with the two questions, the contributor&rsquo;s answers and their own artwork.</figcaption>
+                </figure>
+            </div>
+            <p class="mt-8"><a href="https://blogs.esa.int/10-years-since-rosetta/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Explore the live exhibition<span class="sr-only"> (opens in a new tab)</span> &rarr;</a></p>
+        </div>
+    </section>
+
+    <!-- Outcome and reflection -->
+    <section id="reflection" class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Outcome and reflection</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-8">Stories, told with care</h2>
+            <div class="card mb-8" data-reveal>
+                <p class="text-accent-deep font-semibold mb-3 text-sm uppercase tracking-wide">Outcome</p>
+                <p class="text-ink-soft prose-measure">The stakeholders were emotional and happy with the result. The exhibition is a meaningful page that highlights people&rsquo;s stories from within the technology and space sector, told in their own words.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="card" data-reveal>
+                    <p class="text-accent-deep font-semibold mb-3 text-sm uppercase tracking-wide">During the project</p>
+                    <p class="text-ink-soft mb-4">Alongside the work with the editors, I conducted five interviews with stakeholders. That let me hear their experiences directly, not only read them.</p>
+                    <p class="text-ink-soft">I applied empathy and UX principles to the tone and the structure of the page, so each story kept its own voice and the page stayed simple to move through.</p>
+                </div>
+                <div class="card" data-reveal>
+                    <p class="text-accent-deep font-semibold mb-3 text-sm uppercase tracking-wide">Looking back</p>
+                    <p class="text-ink-soft mb-4">I came closer to people and showcased their own experiences, bringing my values as a UX designer to the page.</p>
+                    <p class="text-ink-soft">The project also deepened my understanding of how people can connect a completely personal story with a space mission.</p>
+                </div>
+            </div>
+            <div class="quote-block mt-8" data-reveal>
+                <p class="text-butter font-semibold mb-3 text-sm uppercase tracking-wide">The moment that stood out</p>
+                <blockquote class="text-xl">People followed this mission every day or every week, and tied a large part of their life to it.</blockquote>
+                <p class="mt-4 text-panel-text opacity-80 text-sm">What I took from the interviews: for these people, Rosetta was not only a space mission, it ran alongside their own lives for years.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-panel text-panel-text py-12">
+        <div class="site-container">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="font-heading font-medium text-xl mb-4 text-panel-text">Paris Zachariadis</h3>
+                    <p class="text-panel-text opacity-80">Creating meaningful digital experiences through thoughtful design.</p>
+                </div>
+                <div>
+                    <h3 class="font-heading font-medium text-lg mb-4 text-panel-text">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-panel-text opacity-80 hover:opacity-100 transition">Home</a></li>
+                        <li><a href="about.html" class="text-panel-text opacity-80 hover:opacity-100 transition">About</a></li>
+                        <li><a href="resume.html" class="text-panel-text opacity-80 hover:opacity-100 transition">Resume</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-heading font-medium text-lg mb-4 text-panel-text">Connect</h3>
+                    <ul class="space-y-2">
+                        <li><a href="https://www.linkedin.com/in/paris-zachariadis/" target="_blank" rel="noopener noreferrer" class="text-panel-text opacity-80 hover:opacity-100 transition">LinkedIn</a></li>
+                        <li><a href="https://www.linkedin.com/in/paris-zachariadis/" data-m="cGFyaHMxNzdAZ21haWwuY29t" class="text-panel-text opacity-80 hover:opacity-100 transition">Email</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-white/10 text-center">
+                <p class="text-panel-text opacity-70 text-sm">&copy; 2026 Paris Zachariadis. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            mobileMenuButton.setAttribute('aria-expanded', String(!isHidden));
+        });
+
+        // ---- Images not added yet: swap for a labelled placeholder ----
+        document.querySelectorAll('img[data-fallback]').forEach(img => {
+            const swap = () => {
+                const slot = document.createElement('div');
+                slot.className = 'image-slot';
+                slot.style.minHeight = '12rem';
+                slot.textContent = 'Image to be added: ' + img.getAttribute('src').split('/').pop();
+                img.replaceWith(slot);
+            };
+            if (img.complete && img.naturalWidth === 0) swap(); else img.addEventListener('error', swap, { once: true });
+        });
+
+        // ---- Scroll reveals ----
+        const motionOk = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (motionOk && 'IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+            }, { threshold: 0.15 });
+            document.querySelectorAll('[data-reveal]').forEach((el, i) => {
+                el.classList.add('reveal');
+                el.style.transitionDelay = ((i % 3) * 90) + 'ms';
+                io.observe(el);
+            });
+        }
+    </script>
+</body>
+</html>

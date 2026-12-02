@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drone delivery loyalty app | Paris Zachariadis</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#F6EFE3">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Paris Zachariadis">
+    <meta property="og:title" content="Drone delivery loyalty app | Paris Zachariadis">
+    <meta property="og:description" content="Personal project: a loyalty app for a drone shipping company, designed for doctors, lab technicians and other health workers who need to send and receive medical products.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://pariszach.github.io/drone-app.html">
+    <meta property="og:url" content="https://pariszach.github.io/drone-app.html">
+    <meta property="og:image" content="https://pariszach.github.io/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="https://pariszach.github.io/og-image.png">
+    <meta name="description" content="Personal project: a loyalty app for a drone shipping company, designed for doctors, lab technicians and other health workers who need to send and receive medical products.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="tailwind.css">
+    <script src="portfolio-game.js" defer></script>
+    <script src="site.js" defer></script>
+</head>
+<body class="bg-canvas text-ink-soft">
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-canvas border-b border-line">
+        <div class="site-container flex items-center justify-between h-16">
+            <a href="index.html" class="font-heading font-medium text-ink text-xl no-underline hover:text-accent-deep transition">Paris Zachariadis</a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="text-ink-soft hover:text-ink transition">Home</a>
+                <a href="about.html" class="text-ink-soft hover:text-ink transition">About</a>
+                <a href="resume.html" class="text-ink-soft hover:text-ink transition">Resume</a>
+                <a href="index.html#contact" class="text-ink-soft hover:text-ink transition">Contact</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-ink-soft hover:text-ink hover:bg-soft transition-colors" aria-label="Toggle menu" aria-controls="mobile-menu" aria-expanded="false">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-canvas border-t border-line">
+            <div class="px-4 py-3 space-y-2">
+                <a href="index.html" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">About</a>
+                <a href="resume.html" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">Resume</a>
+                <a href="index.html#contact" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="section bg-surface">
+        <div class="site-container">
+            <a href="index.html#more-work" class="inline-block mb-8 text-sm no-underline hover:underline">&larr; All work</a>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="flex flex-wrap gap-2 mb-5">
+                        <span class="tag">Project</span>
+                        <span class="tag">Mobile app</span>
+                        <span class="tag">Personal project</span>
+                    </div>
+                    <h1 class="text-4xl md:text-5xl leading-tight font-heading font-medium text-ink mb-6">A loyalty app for drone deliveries</h1>
+                    <p class="text-lg text-ink-soft prose-measure mb-8">An app for a drone shipping company that rewards users the more they use it, built for doctors and health workers who send and receive medical products.</p>
+                    <a href="https://drone-buddy-rewards.lovable.app" target="_blank" rel="noopener noreferrer" class="btn">Open the live app<span class="sr-only"> (opens in a new tab)</span> &rarr;</a>
+                </div>
+                <div class="flex justify-center">
+                                        <div class="overflow-hidden bg-white shadow-lg" style="border-radius: 2.25rem; border: 8px solid var(--color-ink); width: 17rem; max-width: 100%;" data-reveal>
+                        <img src="public/images/drone-app/Drone1.png" alt="The drone app: a live map of a drone in flight, arriving in 8 minutes, with a reward balance of 12,450 XP and 82% progress to the next tier" width="828" height="1466" class="block w-full h-auto">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Summary -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-14 pt-10 border-t border-line">
+                <div class="text-sm">
+                    <span class="text-ink-faint block mb-1">Project type</span>
+                    <span class="text-ink">Personal project</span>
+                </div>
+                <div class="text-sm">
+                    <span class="text-ink-faint block mb-1">My role</span>
+                    <span class="text-ink">UX designer</span>
+                </div>
+                <div class="text-sm">
+                    <span class="text-ink-faint block mb-1">Timeline</span>
+                    <span class="text-ink">1 month</span>
+                </div>
+                <div class="text-sm">
+                    <span class="text-ink-faint block mb-1">Tools</span>
+                    <span class="text-ink">Lovable</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brief -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">The brief</p>
+            <div class="grid md:grid-cols-5 gap-10 lg:gap-16">
+                <div class="md:col-span-3 prose-measure space-y-4">
+                    <p class="text-ink-soft">The app is for a shipping company that delivers by drone. Its focus is loyalty: users collect rewards while they use the app.</p>
+                    <p class="text-ink-soft">The main target group is doctors and health workers, such as lab technicians, who want to receive and ship medical products to patients and hospitals.</p>
+                </div>
+                <div class="md:col-span-2">
+                    <h3 class="text-lg font-heading font-medium text-ink mb-4">What users care about</h3>
+                    <ul class="flex flex-wrap gap-3">
+                        <li class="sticker">Convenience</li>
+                        <li class="sticker">Life-safety</li>
+                        <li class="sticker">Support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rewards -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">The loyalty idea</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-8">Rewards that build trust</h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="card" data-reveal>
+                    <p class="text-ink font-medium mb-1">Discounts</p>
+                    <p class="text-ink-soft text-sm">Savings on products.</p>
+                </div>
+                <div class="card" data-reveal>
+                    <p class="text-ink font-medium mb-1">Fast tracking</p>
+                    <p class="text-ink-soft text-sm">Faster deliveries.</p>
+                </div>
+                <div class="card" data-reveal>
+                    <p class="text-ink font-medium mb-1">Priority</p>
+                    <p class="text-ink-soft text-sm">Priority handling for orders.</p>
+                </div>
+                <div class="card" data-reveal>
+                    <p class="text-ink font-medium mb-1">Live support</p>
+                    <p class="text-ink-soft text-sm">Help when users need it.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personas -->
+    <section id="personas" class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Who it is for</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-8">Two personas</h2>
+            <div class="grid lg:grid-cols-2 gap-8 items-start">
+                <article class="card" data-reveal>
+                    <h3 class="text-2xl font-heading font-medium text-ink mb-1">Michael Collins</h3>
+                    <p class="text-ink-faint text-sm mb-4">Lab technician, sometimes works from home</p>
+                    <p class="text-ink-soft mb-5">Michael is a lab technician who needs a trusted app to order and ship important medical supplies, such as rapid transport of lab samples and prescriptions between clinics and patients&rsquo; homes. Like with ambulances, high-priority routing and complimentary secure-handling upgrades are crucial. Strict compliance tracking and automated reordering also matter a lot to him.</p>
+                    <blockquote class="mb-5 rounded-2xl bg-butter-tint border border-butter p-4 text-ink font-heading italic">&ldquo;Empathy is one of the personal values that made me start a career as a doctor. I truly believe that technology can play a key factor for serving the humanity&rdquo;</blockquote>
+                    <dl class="divide-y divide-line border-y border-line text-sm mb-6">
+                        <div class="flex justify-between gap-4 py-2"><dt class="text-ink-faint">Age</dt><dd class="text-ink text-right">34</dd></div>
+                        <div class="flex justify-between gap-4 py-2"><dt class="text-ink-faint">Education</dt><dd class="text-ink text-right">Masters</dd></div>
+                        <div class="flex justify-between gap-4 py-2"><dt class="text-ink-faint">Hometown</dt><dd class="text-ink text-right">Athens, Greece</dd></div>
+                        <div class="flex justify-between gap-4 py-2"><dt class="text-ink-faint">Family</dt><dd class="text-ink text-right">Married, no children</dd></div>
+                    </dl>
+                    <p class="text-accent-deep font-semibold mb-2 text-xs uppercase tracking-wide">Problem statement</p>
+                    <p class="text-ink-soft mb-6">Michael is a motivated lab technician who needs a reliable experience for ordering and shipping medical products, because his work is crucial and sometimes takes place from home.</p>
+                    <div class="grid sm:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <p class="text-accent-deep font-semibold mb-2 text-xs uppercase tracking-wide">Goals</p>
+                            <ul class="list-disc pl-5 space-y-1 text-ink-soft text-sm">
+                        <li>First-level delivery and ordering</li>
+                        <li>The fastest and most reliable times</li>
+                        <li>To be able to order and deliver medical supplies between patients and hospitals</li>
+                        <li>A trustworthy, quality source of medical products and companies</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="text-accent-deep font-semibold mb-2 text-xs uppercase tracking-wide">Frustrations</p>
+                            <ul class="list-disc pl-5 space-y-1 text-ink-soft text-sm">
+                        <li>App and road traffic</li>
+                        <li>Highest priority over other customers</li>
+                        <li>Trust within deliveries</li>
+                        <li>Quality and accessible application environment</li>
+                        <li>Sources need to be approved by large health organisations</li>
+                        <li>The app must comply with common and crucial medical rules that he can check if he wants to</li>
+                        <li>He is thoughtful about the app and its intermediary entities having a way of communication</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="rounded-2xl bg-soft p-5">
+                        <p class="text-accent-deep font-semibold mb-2 text-xs uppercase tracking-wide">Goal statement</p>
+                        <p class="text-ink-soft text-sm mb-4">Our loyalty application will let users acquire different kinds of rewards, such as discounts on products, fast tracking and deliveries, priority and live support. Health workers and busy parents will be able to use these loyalties for their personal needs by relying on an accessible and trustworthy digital app. We will measure effectiveness by offering an accessible and effective delivery app that solves the common trust problem and introduces a new way of supporting customers.</p>
+                        <p class="text-accent-deep font-semibold mb-2 text-xs uppercase tracking-wide">Hypothesis</p>
+                        <p class="text-ink-soft text-sm">If we introduce credibility via fast tracking and priority loyalty rewards, then Michael will be able to trust the application and rely on using it during home shifts.</p>
+                    </div>
+                </article>
+                <article class="card" data-reveal>
+                    <h3 class="text-2xl font-heading font-medium text-ink mb-1">Linda Young</h3>
+                    <p class="text-ink-faint text-sm mb-4">Busy remote-working parent</p>
+                    <p class="text-ink-soft mb-5">Linda doesn&rsquo;t necessarily need to ship products using the app. She needs access to an immediate source of products. The loyalty app offers rewards such as fast delivery and order priority.</p>
+                    <blockquote class="mb-5 rounded-2xl bg-butter-tint border border-butter p-4 text-ink font-heading italic">&ldquo;Patience is not always the key to my day to day tasks, that&rsquo;s why I need to have a fast and reliable way for my deliveries&rdquo;</blockquote>
+                    <dl class="divide-y divide-line border-y border-line text-sm mb-6">
+                        <div class="flex justify-between gap-4 py-2"><dt class="text-ink-faint">Age</dt><dd class="text-ink text-right">45</dd></div>
+                        <div class="flex justify-between gap-4 py-2"><dt class="text-ink-faint">Education</dt><dd class="text-ink text-right">Post graduate</dd></div>
+                        <div class="flex justify-between gap-4 py-2"><dt class="text-ink-faint">Hometown</dt><dd class="text-ink text-right">Amsterdam, Netherlands</dd></div>
+                        <div class="flex justify-between gap-4 py-2"><dt class="text-ink-faint">Family</dt><dd class="text-ink text-right">Married, young children</dd></div>
+                        <div class="flex justify-between gap-4 py-2"><dt class="text-ink-faint">Occupation</dt><dd class="text-ink text-right">Remote professional</dd></div>
+                    </dl>
+                    <p class="text-accent-deep font-semibold mb-2 text-xs uppercase tracking-wide">Problem statement</p>
+                    <p class="text-ink-soft mb-6">Linda is a busy remote-working parent who needs a fast experience for ordering and shipping necessity products, because she does not have much spare time during the day.</p>
+                    <div class="grid sm:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <p class="text-accent-deep font-semibold mb-2 text-xs uppercase tracking-wide">Goals</p>
+                            <ul class="list-disc pl-5 space-y-1 text-ink-soft text-sm">
+                        <li>Have a fast tracking application</li>
+                        <li>She can trust it when she needs to order, and in some occasions ship, an important product</li>
+                        <li>Instant gratification or emergency mitigation</li>
+                        <li>A &ldquo;Priority Flash&rdquo; tier</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="text-accent-deep font-semibold mb-2 text-xs uppercase tracking-wide">Frustrations</p>
+                            <ul class="list-disc pl-5 space-y-1 text-ink-soft text-sm">
+                        <li>Large time-queues and the importance of fast delivery</li>
+                        <li>She is stressed about her daily time spent on common tasks</li>
+                        <li>She is worried that she won&rsquo;t be able to use the app if it is complicated</li>
+                        <li>A shipping company with drones is something new to her, but she is willing to try</li>
+                        <li>She is afraid that she will waste time on the app rather than finishing useful tasks or spending time with her family</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="rounded-2xl bg-soft p-5">
+                        <p class="text-accent-deep font-semibold mb-2 text-xs uppercase tracking-wide">Goal statement</p>
+                        <p class="text-ink-soft text-sm mb-4">Our loyalty app will let users access a wide range of products in a friendly digital app environment. For Linda, a busy work-from-home parent, it provides a reliable way of doing her groceries while leaving time to complete her daily tasks. We will measure effectiveness by implementing a comfortable shopping experience and loyalty rewards that serve her needs of fast delivery and accessibility.</p>
+                        <p class="text-accent-deep font-semibold mb-2 text-xs uppercase tracking-wide">Hypothesis</p>
+                        <p class="text-ink-soft text-sm">If we create an accessible and friendly application with fast delivery rates, Linda will be able to work and take care of her children without wasting time physically shopping for needed products.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design decisions -->
+    <section id="decisions" class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Design decisions</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-4">Shaped by the personas</h2>
+            <p class="text-ink-soft mb-8 prose-measure">The design choices follow the personas&rsquo; needs, frustrations and desires. Each one links a need to a loyalty reward or an interface goal.</p>
+            <ul class="grid md:grid-cols-2 gap-6">
+                <li class="card" data-reveal>
+                    <p class="text-ink-faint text-xs uppercase tracking-wide mb-2">Michael</p>
+                    <p class="text-ink-soft text-sm mb-3"><strong class="text-ink font-medium">Need:</strong> High-priority routing and the fastest, most reliable delivery times.</p>
+                    <p class="text-ink-soft text-sm"><strong class="text-ink font-medium">Design response:</strong> Fast tracking and priority rewards, so his deliveries are handled first.</p>
+                </li>
+                <li class="card" data-reveal>
+                    <p class="text-ink-faint text-xs uppercase tracking-wide mb-2">Michael</p>
+                    <p class="text-ink-soft text-sm mb-3"><strong class="text-ink font-medium">Need:</strong> Trust within deliveries, and approved, compliant sources.</p>
+                    <p class="text-ink-soft text-sm"><strong class="text-ink font-medium">Design response:</strong> Credibility as the core of the concept: rewards are used to build trust in the app.</p>
+                </li>
+                <li class="card" data-reveal>
+                    <p class="text-ink-faint text-xs uppercase tracking-wide mb-2">Michael</p>
+                    <p class="text-ink-soft text-sm mb-3"><strong class="text-ink font-medium">Need:</strong> A way to communicate with the app and the parties behind it.</p>
+                    <p class="text-ink-soft text-sm"><strong class="text-ink font-medium">Design response:</strong> Live support as one of the loyalty rewards.</p>
+                </li>
+                <li class="card" data-reveal>
+                    <p class="text-ink-faint text-xs uppercase tracking-wide mb-2">Linda</p>
+                    <p class="text-ink-soft text-sm mb-3"><strong class="text-ink font-medium">Need:</strong> Little spare time and frustration with long queues.</p>
+                    <p class="text-ink-soft text-sm"><strong class="text-ink font-medium">Design response:</strong> Fast delivery and a &ldquo;Priority Flash&rdquo; tier for urgent orders.</p>
+                </li>
+                <li class="card" data-reveal>
+                    <p class="text-ink-faint text-xs uppercase tracking-wide mb-2">Linda</p>
+                    <p class="text-ink-soft text-sm mb-3"><strong class="text-ink font-medium">Need:</strong> Fear of an app that is complicated and wastes her time.</p>
+                    <p class="text-ink-soft text-sm"><strong class="text-ink font-medium">Design response:</strong> An accessible, friendly interface that is quick to learn.</p>
+                </li>
+                <li class="card" data-reveal>
+                    <p class="text-ink-faint text-xs uppercase tracking-wide mb-2">Linda</p>
+                    <p class="text-ink-soft text-sm mb-3"><strong class="text-ink font-medium">Need:</strong> Access to everyday products without going shopping.</p>
+                    <p class="text-ink-soft text-sm"><strong class="text-ink font-medium">Design response:</strong> A wide product range, with discounts as a reward for using the app.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Screens -->
+    <section id="screens" class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">The design</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-8">Key screens</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-x-5 gap-y-10 md:gap-x-8">
+                <figure class="text-center" data-reveal>
+                    <div class="overflow-hidden bg-white shadow-lg mx-auto transition duration-300 hover:-translate-y-1" style="border-radius: 2rem; border: 6px solid var(--color-ink); max-width: 15rem;">
+                        <img src="public/images/drone-app/Drone1.png" alt="The drone app: a live map of a drone in flight, arriving in 8 minutes, with a reward balance of 12,450 XP and 82% progress to the next tier" width="828" height="1466" loading="lazy" class="block w-full h-auto">
+                    </div>
+                    <figcaption class="mt-4">
+                        <span class="block text-ink font-medium">Ongoing delivery</span>
+                        <span class="block text-ink-soft text-sm mt-1">Live flight tracking with an ETA, plus the XP balance and progress towards the next level.</span>
+                    </figcaption>
+                </figure>
+                <figure class="text-center md:mt-12" data-reveal>
+                    <div class="overflow-hidden bg-white shadow-lg mx-auto transition duration-300 hover:-translate-y-1" style="border-radius: 2rem; border: 6px solid var(--color-ink); max-width: 15rem;">
+                        <img src="public/images/drone-app/Drone2.png" alt="The Orders screen with a flight in progress, two launches queued and three recently delivered orders, each showing the XP earned" width="828" height="1466" loading="lazy" class="block w-full h-auto">
+                    </div>
+                    <figcaption class="mt-4">
+                        <span class="block text-ink font-medium">Orders</span>
+                        <span class="block text-ink-soft text-sm mt-1">The orders view: the flight in progress, queued launches, and recently delivered orders with the XP each earned.</span>
+                    </figcaption>
+                </figure>
+                <figure class="text-center" data-reveal>
+                    <div class="overflow-hidden bg-white shadow-lg mx-auto transition duration-300 hover:-translate-y-1" style="border-radius: 2rem; border: 6px solid var(--color-ink); max-width: 15rem;">
+                        <img src="public/images/drone-app/Drone3.png" alt="The Rewards screen with an XP balance of 12,450, a featured same-hour delivery reward and the start of the rewards catalogue" width="828" height="1466" loading="lazy" class="block w-full h-auto">
+                    </div>
+                    <figcaption class="mt-4">
+                        <span class="block text-ink font-medium">Loyalty features and rewards</span>
+                        <span class="block text-ink-soft text-sm mt-1">The rewards hub: the XP balance, a featured reward and the catalogue of rewards.</span>
+                    </figcaption>
+                </figure>
+                <figure class="text-center md:mt-12" data-reveal>
+                    <div class="overflow-hidden bg-white shadow-lg mx-auto transition duration-300 hover:-translate-y-1" style="border-radius: 2rem; border: 6px solid var(--color-ink); max-width: 15rem;">
+                        <img src="public/images/drone-app/Drone4.png" alt="Redeemable rewards with their XP cost, some locked, and a Gold Wing perks list including a priority dispatch lane and cargo insurance" width="828" height="1466" loading="lazy" class="block w-full h-auto">
+                    </div>
+                    <figcaption class="mt-4">
+                        <span class="block text-ink font-medium">XP points and redeemables</span>
+                        <span class="block text-ink-soft text-sm mt-1">Items and services to redeem with XP, locked ones greyed out, and the perks of the user&rsquo;s tier.</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live app -->
+    <section id="live-app" class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Try it</p>
+            <div class="prose-measure mb-8">
+                <p class="text-ink-soft">The app was built in Lovable and is live. Click through it below, or open it in its own tab.</p>
+            </div>
+            <div class="mx-auto overflow-hidden bg-white shadow-lg" style="border-radius: 2.25rem; border: 8px solid var(--color-ink); max-width: 24rem; height: 42rem;">
+                <iframe class="w-full h-full" title="Drone delivery loyalty app, live on Lovable" loading="lazy" src="https://drone-buddy-rewards.lovable.app"></iframe>
+            </div>
+            <p class="mt-4 text-sm text-center"><a href="https://drone-buddy-rewards.lovable.app" target="_blank" rel="noopener noreferrer" class="hover:underline">Open the live app in a new tab<span class="sr-only"> (opens in a new tab)</span></a></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-panel text-panel-text py-12">
+        <div class="site-container">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="font-heading font-medium text-xl mb-4 text-panel-text">Paris Zachariadis</h3>
+                    <p class="text-panel-text opacity-80">Creating meaningful digital experiences through thoughtful design.</p>
+                </div>
+                <div>
+                    <h3 class="font-heading font-medium text-lg mb-4 text-panel-text">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-panel-text opacity-80 hover:opacity-100 transition">Home</a></li>
+                        <li><a href="about.html" class="text-panel-text opacity-80 hover:opacity-100 transition">About</a></li>
+                        <li><a href="resume.html" class="text-panel-text opacity-80 hover:opacity-100 transition">Resume</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-heading font-medium text-lg mb-4 text-panel-text">Connect</h3>
+                    <ul class="space-y-2">
+                        <li><a href="https://www.linkedin.com/in/paris-zachariadis/" target="_blank" rel="noopener noreferrer" class="text-panel-text opacity-80 hover:opacity-100 transition">LinkedIn</a></li>
+                        <li><a href="https://www.linkedin.com/in/paris-zachariadis/" data-m="cGFyaHMxNzdAZ21haWwuY29t" class="text-panel-text opacity-80 hover:opacity-100 transition">Email</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-white/10 text-center">
+                <p class="text-panel-text opacity-70 text-sm">&copy; 2026 Paris Zachariadis. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            mobileMenuButton.setAttribute('aria-expanded', String(!isHidden));
+        });
+
+        // ---- Images not added yet: swap for a labelled placeholder ----
+        document.querySelectorAll('img[data-fallback]').forEach(img => {
+            const swap = () => {
+                const slot = document.createElement('div');
+                slot.className = 'image-slot';
+                slot.style.minHeight = '12rem';
+                slot.textContent = 'Image to be added: ' + img.getAttribute('src').split('/').pop();
+                img.replaceWith(slot);
+            };
+            if (img.complete && img.naturalWidth === 0) swap(); else img.addEventListener('error', swap, { once: true });
+        });
+
+        // ---- Scroll reveals ----
+        const motionOk = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (motionOk && 'IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+            }, { threshold: 0.15 });
+            document.querySelectorAll('[data-reveal]').forEach((el, i) => {
+                el.classList.add('reveal');
+                el.style.transitionDelay = ((i % 3) * 90) + 'ms';
+                io.observe(el);
+            });
+        }
+    </script>
+</body>
+</html>

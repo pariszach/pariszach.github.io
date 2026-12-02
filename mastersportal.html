@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redesigning Mastersportal | Paris Zachariadis</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#F6EFE3">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Paris Zachariadis">
+    <meta property="og:title" content="Redesigning Mastersportal | Paris Zachariadis">
+    <meta property="og:description" content="Case study: redesigning the article and overview pages of Studyportal's Mastersportal, built around research with students and a trustworthy, accessible comparison model.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://pariszach.github.io/mastersportal.html">
+    <meta property="og:url" content="https://pariszach.github.io/mastersportal.html">
+    <meta property="og:image" content="https://pariszach.github.io/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="https://pariszach.github.io/og-image.png">
+    <meta name="description" content="Case study: redesigning the article and overview pages of Studyportal's Mastersportal, built around research with students and a trustworthy, accessible comparison model.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="tailwind.css">
+    <script src="portfolio-game.js" defer></script>
+    <script src="site.js" defer></script>
+</head>
+<body class="bg-canvas text-ink-soft">
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-canvas border-b border-line">
+        <div class="site-container flex items-center justify-between h-16">
+            <a href="index.html" class="font-heading font-medium text-ink text-xl no-underline hover:text-accent-deep transition">Paris Zachariadis</a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="text-ink-soft hover:text-ink transition">Home</a>
+                <a href="about.html" class="text-ink-soft hover:text-ink transition">About</a>
+                <a href="resume.html" class="text-ink-soft hover:text-ink transition">Resume</a>
+                <a href="index.html#contact" class="text-ink-soft hover:text-ink transition">Contact</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-ink-soft hover:text-ink hover:bg-soft transition-colors" aria-label="Toggle menu" aria-controls="mobile-menu" aria-expanded="false">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-canvas border-t border-line">
+            <div class="px-4 py-3 space-y-2">
+                <a href="index.html" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">About</a>
+                <a href="resume.html" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">Resume</a>
+                <a href="index.html#contact" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="section bg-surface">
+        <div class="site-container">
+            <div class="max-w-3xl">
+                <a href="index.html#case-studies" class="inline-block mb-6 text-sm no-underline hover:underline">&larr; All case studies</a>
+                <h1 class="text-4xl md:text-5xl leading-tight font-heading font-medium text-ink mb-6">Redesigning Mastersportal</h1>
+                <p class="text-lg text-ink-soft prose-measure mb-8">Redesigning the article and overview pages of Studyportal, so students can compare master's degrees with confidence.</p>
+
+                <!-- Summary -->
+                <div class="grid md:grid-cols-2 gap-6 mt-12">
+                    <div class="text-sm">
+                        <span class="text-ink-faint block mb-1">Role</span>
+                        <span class="text-ink">UX Designer</span>
+                    </div>
+                    <div class="text-sm">
+                        <span class="text-ink-faint block mb-1">Client</span>
+                        <span class="text-ink">Studyportal (external client of my university)</span>
+                    </div>
+                    <div class="text-sm">
+                        <span class="text-ink-faint block mb-1">Timeline</span>
+                        <span class="text-ink">1.5 months</span>
+                    </div>
+                    <div class="text-sm">
+                        <span class="text-ink-faint block mb-1">Audience</span>
+                        <span class="text-ink">Students looking for a master's degree</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Introduction</p>
+            <div class="prose-measure space-y-6">
+                <p class="text-ink-soft">This project redesigns the article and overview pages of Studyportal's Mastersportal. The aims are to increase user engagement, improve the usability of the site, and build a trustworthy model that is reliable and accessible to everyone, supporting users while they search for the best comparison and the most efficient fit for their degree.</p>
+                <p class="text-ink-soft">The key factors in the redesign are strengthening the user experience, improving functionality, and increasing the website's traffic. The current article page structure also falls short on accessibility and learnability.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research set-up -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Research set-up</p>
+            <div class="prose-measure mb-8">
+                <p class="text-ink-soft">To understand what people need from Mastersportal, I combined three research methods and focused on one main target group.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="card" data-reveal>
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Desk research</h3>
+                    <p class="text-ink-soft text-sm">Looking at the existing site and the context around it, to understand how it works today.</p>
+                </div>
+                <div class="card" data-reveal>
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Interviews</h3>
+                    <p class="text-ink-soft text-sm">Talking to students directly about how they search for and compare master's degrees.</p>
+                </div>
+                <div class="card" data-reveal>
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Personas</h3>
+                    <p class="text-ink-soft text-sm">Turning what I learned into profiles that kept the design focused on real needs.</p>
+                </div>
+            </div>
+            <div class="prose-measure mt-8">
+                <p class="text-ink-soft"><strong class="text-ink font-medium">Target group:</strong> bachelor&rsquo;s and master&rsquo;s students. The portal aims to offer usable information, such as universities and fees, to anyone who wants to study for a master's degree.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personas (flip cards) -->
+    <section id="personas" class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Personas</p>
+            <div class="prose-measure mb-8">
+                <p class="text-ink-soft">The client provided two personas of already defined target groups, Emma and Deepak. They guided the research and kept the design focused on real student needs. Select a card to see the details behind each one.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl">
+                <div class="flip" data-flip data-reveal>
+                    <div class="flip-inner">
+                        <div class="flip-face flip-front" data-face="front">
+                            <div class="flex items-center gap-4 mb-4">
+                                <img src="public/images/mastersportal/PersonaEmma.jpg" alt="Portrait of Emma Smith, a smiling young woman with long auburn hair" width="206" height="172" loading="lazy" class="h-24 w-24 rounded-full object-cover shrink-0">
+                                <div>
+                                    <h3 class="text-xl font-heading font-medium text-ink">Emma Smith</h3>
+                                    <p class="text-ink-faint text-sm">Persona 1 &middot; 21, Baltimore, US</p>
+                                </div>
+                            </div>
+                            <ul class="list-disc pl-5 text-ink-soft text-sm space-y-1 mb-4"><li>Curious to meet new people</li><li>Self-financed</li><li>Wants to live abroad</li></ul>
+                            <blockquote class="text-ink text-sm italic border-l-2 border-accent pl-3 mb-4">&ldquo;I am super excited to study abroad. I think it will be a great experience meeting new people from different cultures. Still, it also scares me to make this decision. It is a big step with lots of uncertainties&rdquo;</blockquote>
+                            <button type="button" class="btn inline-flex self-start mt-auto" data-flip-btn aria-pressed="false">See the details</button>
+                        </div>
+                        <div class="flip-face flip-back" data-face="back" aria-hidden="true">
+                            <p class="text-ink-soft text-sm mb-3">Emma is in her final year of a B.A. in Digital Communication at the University of Baltimore. She wants to do her Master&rsquo;s in Europe and has been looking for information about different options, mainly online. She is convinced it is a great opportunity, but she also has doubts, and her closest friends and parents raise many questions. She needs to be well-informed about the study, country and university to convince herself and others.</p>
+                            <h4 class="text-ink font-medium text-sm mb-1">Motivators</h4>
+                            <ul class="list-disc pl-5 text-ink-soft text-sm space-y-1 mb-3"><li>She is curious to meet new people.</li><li>She wants to show her independence to her family.</li><li>She wants the best possible education to increase her chances at the beginning of her career.</li></ul>
+                            <h4 class="text-ink font-medium text-sm mb-1">Habits</h4>
+                            <ul class="list-disc pl-5 text-ink-soft text-sm space-y-1 mb-4"><li>She has an outgoing personality. She likes to be among friends, but also spends a lot of time online.</li><li>She has strong opinions but still seeks confirmation and approval from her closest friends and family.</li></ul>
+                            <button type="button" class="btn inline-flex self-start mt-auto" data-flip-btn aria-pressed="true">Back to the profile</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="flip" data-flip data-reveal>
+                    <div class="flip-inner">
+                        <div class="flip-face flip-front" data-face="front">
+                            <div class="flex items-center gap-4 mb-4">
+                                <img src="public/images/mastersportal/PersonaDeepak.jpg" alt="Portrait of Deepak Patel, a smiling young man with glasses and short dark hair" width="206" height="172" loading="lazy" class="h-24 w-24 rounded-full object-cover shrink-0">
+                                <div>
+                                    <h3 class="text-xl font-heading font-medium text-ink">Deepak Patel</h3>
+                                    <p class="text-ink-faint text-sm">Persona 2 &middot; 25, Maharashtra, India</p>
+                                </div>
+                            </div>
+                            <ul class="list-disc pl-5 text-ink-soft text-sm space-y-1 mb-4"><li>Better quality of studies</li><li>Dependent on a scholarship</li><li>Wants to move abroad for a higher standard of living</li></ul>
+                            <blockquote class="text-ink text-sm italic border-l-2 border-accent pl-3 mb-4">&ldquo;I want to study abroad because universities and living standards in my country aren&rsquo;t great. I would have higher chances of being able to get a job in a country where I graduated in.&rdquo;</blockquote>
+                            <button type="button" class="btn inline-flex self-start mt-auto" data-flip-btn aria-pressed="false">See the details</button>
+                        </div>
+                        <div class="flip-face flip-back" data-face="back" aria-hidden="true">
+                            <p class="text-ink-soft text-sm mb-3">Deepak finished his B.A. in Biomedical Engineering a bit over a year ago and works as a Customer Support Agent at Microsoft. He is looking for a Master&rsquo;s in Canada or Germany, because these countries have the most promising visa specifications. He needs his parents&rsquo; approval for his plan, as parental influence plays an important role in his culture, so he needs to be well-informed about the opportunities the Master&rsquo;s could bring him.</p>
+                            <h4 class="text-ink font-medium text-sm mb-1">Motivators</h4>
+                            <ul class="list-disc pl-5 text-ink-soft text-sm space-y-1 mb-3"><li>He wants to study abroad to get a higher quality of education than what is available at home.</li><li>He wants to set an example for his siblings.</li><li>He wants to be able to get a job and visa to settle abroad for a higher standard of living.</li></ul>
+                            <h4 class="text-ink font-medium text-sm mb-1">Habits</h4>
+                            <ul class="list-disc pl-5 text-ink-soft text-sm space-y-1 mb-4"><li>He is a hard worker, confirmed by his grades, while managing balancing work with his busy social life.</li><li>He gathers all the information he can on possible studies, which he then presents to his family so they can make a choice.</li></ul>
+                            <button type="button" class="btn inline-flex self-start mt-auto" data-flip-btn aria-pressed="true">Back to the profile</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design vision -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Design vision</p>
+            <div class="quote-block max-w-3xl mb-8">
+                <blockquote class="text-xl">"Keeping users engaged through values in design."</blockquote>
+            </div>
+            <div class="prose-measure mb-8">
+                <p class="text-ink-soft">The user data showed that the improved Mastersportal pages need to be built around users' needs. The redesign focuses on four things:</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="card" data-reveal>
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Simple but interactive</h3>
+                    <p class="text-ink-soft text-sm">An interactive but simple environment for the articles and the overview page.</p>
+                </div>
+                <div class="card" data-reveal>
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Minimal, functional assets</h3>
+                    <p class="text-ink-soft text-sm">Design assets that keep users engaged without adding noise.</p>
+                </div>
+                <div class="card" data-reveal>
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Readable articles</h3>
+                    <p class="text-ink-soft text-sm">Better readability and less confusion on the article page.</p>
+                </div>
+                <div class="card" data-reveal>
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Reasons to stay</h3>
+                    <p class="text-ink-soft text-sm">Aesthetic choices that make users want to stay on the site.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process timeline -->
+    <section id="process" class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Research and design phase</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-4">From research to the final design</h2>
+            <div class="prose-measure mb-12">
+                <p class="text-ink-soft">The steps behind the final design choices and the end product, with key pages from the research and design documents.</p>
+            </div>
+            <ol class="timeline max-w-4xl" data-timeline>
+            <li class="timeline-item" data-reveal>
+                <h3 class="text-xl font-heading font-medium text-ink mb-2">1. Research</h3>
+                <p class="text-ink-soft prose-measure">Desk research and interviews with students, the main target group, to understand how they look for and compare master&rsquo;s degrees.</p>
+                <div data-carousel class="mt-5" role="region" aria-roledescription="carousel" aria-label="Key pages from the research document">
+                    <div class="relative overflow-hidden rounded-lg border border-line shadow-md">
+                        <div data-carousel-track tabindex="0" class="flex overflow-x-auto snap-x snap-mandatory no-scrollbar" aria-label="Use the arrow keys to move between pages">
+                            <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="1 of 6: Interviews and observation: thematic analysis" data-caption="Interviews and observation: thematic analysis">
+                                <div class="carousel-stage-paper relative aspect-[4/3]">
+                                    <div class="absolute inset-0 flex items-center justify-center p-4 sm:p-6">
+                                        <button type="button" data-zoom data-full="public/images/mastersportal/ResearchPage6.png" data-alt="Page of the research document on interviews and observation, describing how the recorded sessions were transcribed, coded and grouped into themes" class="zoom-btn max-h-full max-w-full rounded-md shadow-md" aria-label="Enlarge: Interviews and observation: thematic analysis">
+                                            <img src="public/images/mastersportal/ResearchPage6.png" alt="Page of the research document on interviews and observation, describing how the recorded sessions were transcribed, coded and grouped into themes" width="708" height="676" loading="eager" class="block max-h-full max-w-full w-auto h-auto rounded-md bg-white">
+                                        </button>
+                                    </div>
+                                </div>
+                            </figure>
+                            <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="2 of 6: High-level insights from the research" data-caption="High-level insights from the research">
+                                <div class="carousel-stage-paper relative aspect-[4/3]">
+                                    <div class="absolute inset-0 flex items-center justify-center p-4 sm:p-6">
+                                        <button type="button" data-zoom data-full="public/images/mastersportal/ResearchPage1.png" data-alt="Diagram of five research insights, shown as coloured boxes around two high-level insights and the research questions they raise" class="zoom-btn max-h-full max-w-full rounded-md shadow-md" aria-label="Enlarge: High-level insights from the research">
+                                            <img src="public/images/mastersportal/ResearchPage1.png" alt="Diagram of five research insights, shown as coloured boxes around two high-level insights and the research questions they raise" width="700" height="756" loading="lazy" class="block max-h-full max-w-full w-auto h-auto rounded-md bg-white">
+                                        </button>
+                                    </div>
+                                </div>
+                            </figure>
+                            <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="3 of 6: A persona I created: Natalija" data-caption="A persona I created: Natalija">
+                                <div class="carousel-stage-paper relative aspect-[4/3]">
+                                    <div class="absolute inset-0 flex items-center justify-center p-4 sm:p-6">
+                                        <button type="button" data-zoom data-full="public/images/mastersportal/ResearchPage2.png" data-alt="Persona card for Natalija, a 23-year-old international Serbian Bioinformatics student, with her motivation, needs, frustrations and hobbies" class="zoom-btn max-h-full max-w-full rounded-md shadow-md" aria-label="Enlarge: A persona I created: Natalija">
+                                            <img src="public/images/mastersportal/ResearchPage2.png" alt="Persona card for Natalija, a 23-year-old international Serbian Bioinformatics student, with her motivation, needs, frustrations and hobbies" width="890" height="553" loading="lazy" class="block max-h-full max-w-full w-auto h-auto rounded-md bg-white">
+                                        </button>
+                                    </div>
+                                </div>
+                            </figure>
+                            <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="4 of 6: Introduction, target group and insights" data-caption="Introduction, target group and insights">
+                                <div class="carousel-stage-paper relative aspect-[4/3]">
+                                    <div class="absolute inset-0 flex items-center justify-center p-4 sm:p-6">
+                                        <button type="button" data-zoom data-full="public/images/mastersportal/ResearchPage3.png" data-alt="Page of the research document with the introduction, the target group of bachelor and master students, and the client needs: increase traffic and conversion, decrease bouncing" class="zoom-btn max-h-full max-w-full rounded-md shadow-md" aria-label="Enlarge: Introduction, target group and insights">
+                                            <img src="public/images/mastersportal/ResearchPage3.png" alt="Page of the research document with the introduction, the target group of bachelor and master students, and the client needs: increase traffic and conversion, decrease bouncing" width="719" height="809" loading="lazy" class="block max-h-full max-w-full w-auto h-auto rounded-md bg-white">
+                                        </button>
+                                    </div>
+                                </div>
+                            </figure>
+                            <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="5 of 6: Design goal, statement and UX factors" data-caption="Design goal, statement and UX factors">
+                                <div class="carousel-stage-paper relative aspect-[4/3]">
+                                    <div class="absolute inset-0 flex items-center justify-center p-4 sm:p-6">
+                                        <button type="button" data-zoom data-full="public/images/mastersportal/ResearchPage4.png" data-alt="Page of the research document with the design goal, statement and tagline, &quot;No more confusion, I want meaningful content&quot;, and the UX factors autonomy, accessibility, aesthetics and flow" class="zoom-btn max-h-full max-w-full rounded-md shadow-md" aria-label="Enlarge: Design goal, statement and UX factors">
+                                            <img src="public/images/mastersportal/ResearchPage4.png" alt="Page of the research document with the design goal, statement and tagline, &quot;No more confusion, I want meaningful content&quot;, and the UX factors autonomy, accessibility, aesthetics and flow" width="728" height="774" loading="lazy" class="block max-h-full max-w-full w-auto h-auto rounded-md bg-white">
+                                        </button>
+                                    </div>
+                                </div>
+                            </figure>
+                            <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="6 of 6: Next steps: from research to the final redesign" data-caption="Next steps: from research to the final redesign">
+                                <div class="carousel-stage-paper relative aspect-[4/3]">
+                                    <div class="absolute inset-0 flex items-center justify-center p-4 sm:p-6">
+                                        <button type="button" data-zoom data-full="public/images/mastersportal/ResearchPage5.png" data-alt="Flow diagram of the next steps: research, design vision, versions with improved elements, A/B testing, evaluation, application of results and final redesign" class="zoom-btn max-h-full max-w-full rounded-md shadow-md" aria-label="Enlarge: Next steps: from research to the final redesign">
+                                            <img src="public/images/mastersportal/ResearchPage5.png" alt="Flow diagram of the next steps: research, design vision, versions with improved elements, A/B testing, evaluation, application of results and final redesign" width="764" height="503" loading="lazy" class="block max-h-full max-w-full w-auto h-auto rounded-md bg-white">
+                                        </button>
+                                    </div>
+                                </div>
+                            </figure>
+                        </div>
+                        <button type="button" data-carousel-prev class="absolute top-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-pill bg-surface text-ink shadow-md transition hover:bg-soft disabled:opacity-40 disabled:cursor-default left-3" aria-label="Previous page"><svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg></button>
+                        <button type="button" data-carousel-next class="absolute top-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-pill bg-surface text-ink shadow-md transition hover:bg-soft disabled:opacity-40 disabled:cursor-default right-3" aria-label="Next page"><svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg></button>
+                    </div>
+                    <div class="mt-4 flex items-start justify-between gap-4">
+                        <p data-carousel-caption class="text-ink font-medium" aria-live="polite">Interviews and observation: thematic analysis</p>
+                        <p data-carousel-count class="shrink-0 text-ink-faint text-sm pt-0.5">1 / 6</p>
+                    </div>
+                    <div class="mt-3 flex flex-wrap items-center gap-2">
+                            <button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-6 bg-accent-deep" aria-label="Go to page 1: Interviews and observation: thematic analysis" aria-current="true"></button>
+                            <button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to page 2: High-level insights from the research"></button>
+                            <button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to page 3: A persona I created: Natalija"></button>
+                            <button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to page 4: Introduction, target group and insights"></button>
+                            <button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to page 5: Design goal, statement and UX factors"></button>
+                            <button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to page 6: Next steps: from research to the final redesign"></button>
+                    </div>
+                    <p class="mt-4 text-ink-faint text-sm">Select a page to enlarge it.</p>
+                    <a href="https://drive.google.com/file/d/1VukHcRkkkvoB89Jw_qv7Z11yXfTFoPGc/view" target="_blank" rel="noopener noreferrer" class="btn inline-flex mt-4">Read the full research<span class="sr-only"> (opens in a new tab)</span></a>
+                </div>
+            </li>
+            <li class="timeline-item" data-reveal>
+                <h3 class="text-xl font-heading font-medium text-ink mb-2">2. Personas and design vision</h3>
+                <p class="text-ink-soft prose-measure">Starting from the two personas the client provided, <a href="#personas">Emma and Deepak</a>, and the research, I set the design vision: keeping users engaged through values in design.</p>
+            </li>
+            <li class="timeline-item" data-reveal>
+                <h3 class="text-xl font-heading font-medium text-ink mb-2">3. Design</h3>
+                <p class="text-ink-soft prose-measure">The design steps that led to the final design choices.</p>
+                <div data-carousel class="mt-5" role="region" aria-roledescription="carousel" aria-label="Key pages from the design document">
+                    <div class="relative overflow-hidden rounded-lg border border-line shadow-md">
+                        <div data-carousel-track tabindex="0" class="flex overflow-x-auto snap-x snap-mandatory no-scrollbar" aria-label="Use the arrow keys to move between pages">
+                            <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="1 of 6: Narrowed how-might-we questions" data-caption="Narrowed how-might-we questions">
+                                <div class="carousel-stage-paper relative aspect-[4/3]">
+                                    <div class="absolute inset-0 flex items-center justify-center p-4 sm:p-6">
+                                        <button type="button" data-zoom data-full="public/images/mastersportal/DesignPage1.png" data-alt="Board of six narrowed how-might-we questions, each with a pink sticky note describing the idea behind it" class="zoom-btn max-h-full max-w-full rounded-md shadow-md" aria-label="Enlarge: Narrowed how-might-we questions">
+                                            <img src="public/images/mastersportal/DesignPage1.png" alt="Board of six narrowed how-might-we questions, each with a pink sticky note describing the idea behind it" width="1195" height="647" loading="eager" class="block max-h-full max-w-full w-auto h-auto rounded-md bg-white">
+                                        </button>
+                                    </div>
+                                </div>
+                            </figure>
+                            <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="2 of 6: The final concept: a blog-style articles page" data-caption="The final concept: a blog-style articles page">
+                                <div class="carousel-stage-paper relative aspect-[4/3]">
+                                    <div class="absolute inset-0 flex items-center justify-center p-4 sm:p-6">
+                                        <button type="button" data-zoom data-full="public/images/mastersportal/DesignPage2.png" data-alt="Page of the design document describing the final concept, a blog or newspaper style page with a navigation bar, recommended articles, a feedback button and a subscription section" class="zoom-btn max-h-full max-w-full rounded-md shadow-md" aria-label="Enlarge: The final concept: a blog-style articles page">
+                                            <img src="public/images/mastersportal/DesignPage2.png" alt="Page of the design document describing the final concept, a blog or newspaper style page with a navigation bar, recommended articles, a feedback button and a subscription section" width="733" height="576" loading="lazy" class="block max-h-full max-w-full w-auto h-auto rounded-md bg-white">
+                                        </button>
+                                    </div>
+                                </div>
+                            </figure>
+                            <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="3 of 6: Low-fidelity prototype of the articles page" data-caption="Low-fidelity prototype of the articles page">
+                                <div class="carousel-stage-paper relative aspect-[4/3]">
+                                    <div class="absolute inset-0 flex items-center justify-center p-4 sm:p-6">
+                                        <button type="button" data-zoom data-full="public/images/mastersportal/DesignPage3.png" data-alt="Low-fidelity wireframe of the articles page with a filter menu on the left, a main article and two smaller articles" class="zoom-btn max-h-full max-w-full rounded-md shadow-md" aria-label="Enlarge: Low-fidelity prototype of the articles page">
+                                            <img src="public/images/mastersportal/DesignPage3.png" alt="Low-fidelity wireframe of the articles page with a filter menu on the left, a main article and two smaller articles" width="772" height="595" loading="lazy" class="block max-h-full max-w-full w-auto h-auto rounded-md bg-white">
+                                        </button>
+                                    </div>
+                                </div>
+                            </figure>
+                            <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="4 of 6: Home page, with the changes marked in blue" data-caption="Home page, with the changes marked in blue">
+                                <div class="carousel-stage-paper relative aspect-[4/3]">
+                                    <div class="absolute inset-0 flex items-center justify-center p-4 sm:p-6">
+                                        <button type="button" data-zoom data-full="public/images/mastersportal/DesignPage4.png" data-alt="The Mastersportal home page with a hero image, the breadcrumb and a back-to-top button circled in blue" class="zoom-btn max-h-full max-w-full rounded-md shadow-md" aria-label="Enlarge: Home page, with the changes marked in blue">
+                                            <img src="public/images/mastersportal/DesignPage4.png" alt="The Mastersportal home page with a hero image, the breadcrumb and a back-to-top button circled in blue" width="827" height="554" loading="lazy" class="block max-h-full max-w-full w-auto h-auto rounded-md bg-white">
+                                        </button>
+                                    </div>
+                                </div>
+                            </figure>
+                            <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="5 of 6: Articles page, with the functions marked in blue" data-caption="Articles page, with the functions marked in blue">
+                                <div class="carousel-stage-paper relative aspect-[4/3]">
+                                    <div class="absolute inset-0 flex items-center justify-center p-4 sm:p-6">
+                                        <button type="button" data-zoom data-full="public/images/mastersportal/DesignPage5.png" data-alt="Redesigned articles page with a filter menu, featured article cards, ad spaces and a back-to-top button, with functions marked in blue" class="zoom-btn max-h-full max-w-full rounded-md shadow-md" aria-label="Enlarge: Articles page, with the functions marked in blue">
+                                            <img src="public/images/mastersportal/DesignPage5.png" alt="Redesigned articles page with a filter menu, featured article cards, ad spaces and a back-to-top button, with functions marked in blue" width="825" height="537" loading="lazy" class="block max-h-full max-w-full w-auto h-auto rounded-md bg-white">
+                                        </button>
+                                    </div>
+                                </div>
+                            </figure>
+                            <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="6 of 6: Functions and UI elements: pop-up pages" data-caption="Functions and UI elements: pop-up pages">
+                                <div class="carousel-stage-paper relative aspect-[4/3]">
+                                    <div class="absolute inset-0 flex items-center justify-center p-4 sm:p-6">
+                                        <button type="button" data-zoom data-full="public/images/mastersportal/DesignPage6.png" data-alt="Page of the design document on functions and UI elements, explaining the pop-up page function with a row of category buttons and drop-down menus" class="zoom-btn max-h-full max-w-full rounded-md shadow-md" aria-label="Enlarge: Functions and UI elements: pop-up pages">
+                                            <img src="public/images/mastersportal/DesignPage6.png" alt="Page of the design document on functions and UI elements, explaining the pop-up page function with a row of category buttons and drop-down menus" width="841" height="757" loading="lazy" class="block max-h-full max-w-full w-auto h-auto rounded-md bg-white">
+                                        </button>
+                                    </div>
+                                </div>
+                            </figure>
+                        </div>
+                        <button type="button" data-carousel-prev class="absolute top-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-pill bg-surface text-ink shadow-md transition hover:bg-soft disabled:opacity-40 disabled:cursor-default left-3" aria-label="Previous page"><svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg></button>
+                        <button type="button" data-carousel-next class="absolute top-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-pill bg-surface text-ink shadow-md transition hover:bg-soft disabled:opacity-40 disabled:cursor-default right-3" aria-label="Next page"><svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg></button>
+                    </div>
+                    <div class="mt-4 flex items-start justify-between gap-4">
+                        <p data-carousel-caption class="text-ink font-medium" aria-live="polite">Narrowed how-might-we questions</p>
+                        <p data-carousel-count class="shrink-0 text-ink-faint text-sm pt-0.5">1 / 6</p>
+                    </div>
+                    <div class="mt-3 flex flex-wrap items-center gap-2">
+                            <button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-6 bg-accent-deep" aria-label="Go to page 1: Narrowed how-might-we questions" aria-current="true"></button>
+                            <button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to page 2: The final concept: a blog-style articles page"></button>
+                            <button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to page 3: Low-fidelity prototype of the articles page"></button>
+                            <button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to page 4: Home page, with the changes marked in blue"></button>
+                            <button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to page 5: Articles page, with the functions marked in blue"></button>
+                            <button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to page 6: Functions and UI elements: pop-up pages"></button>
+                    </div>
+                    <p class="mt-4 text-ink-faint text-sm">Select a page to enlarge it.</p>
+                    <a href="https://drive.google.com/file/d/1kYvbENC5gKDjDvcTBpXMLYDWPzObbtQk/view" target="_blank" rel="noopener noreferrer" class="btn inline-flex mt-4">Read the full design document<span class="sr-only"> (opens in a new tab)</span></a>
+                </div>
+            </li>
+            <li class="timeline-item" data-reveal>
+                <h3 class="text-xl font-heading font-medium text-ink mb-2">4. Testing and feedback</h3>
+                <p class="text-ink-soft prose-measure">I tested for usability problems and gathered feedback from stakeholders.</p>
+            </li>
+            <li class="timeline-item" data-reveal>
+                <h3 class="text-xl font-heading font-medium text-ink mb-2">5. Final design</h3>
+                <p class="text-ink-soft prose-measure">The final screens, designed in Figma with the feedback applied. <a href="#final-design">See the final design</a>.</p>
+            </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- Final design -->
+    <section id="final-design" class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Final design</p>
+            <div class="prose-measure mb-8">
+                <p class="text-ink-soft">Once I had tested for usability problems, I designed the final screens in Figma and applied the feedback from stakeholders. Drag the slider to compare the current articles page with the redesign, one section at a time.</p>
+            </div>
+
+            <!-- Before / after sliders: current articles page vs the redesign -->
+            <div class="max-w-4xl mx-auto mb-12" data-reveal data-ba-set>
+                <div class="hidden flex-wrap items-center gap-3 mb-4" role="tablist" aria-label="Sections of the articles page" data-ba-tabs>
+                <button type="button" role="tab" id="ba-tab-0" aria-selected="true" aria-controls="ba-panel-0" class="doc-tab rounded-full border border-line px-5 py-2 text-sm font-medium text-ink transition">Featured articles</button>
+                <button type="button" role="tab" id="ba-tab-1" aria-selected="false" aria-controls="ba-panel-1" class="doc-tab rounded-full border border-line px-5 py-2 text-sm font-medium text-ink transition">Recent articles</button>
+                <button type="button" role="tab" id="ba-tab-2" aria-selected="false" aria-controls="ba-panel-2" class="doc-tab rounded-full border border-line px-5 py-2 text-sm font-medium text-ink transition">More articles</button>
+                </div>
+            <div id="ba-panel-0" role="tabpanel" aria-labelledby="ba-tab-0" data-ba-panel>
+                <div class="ba" data-ba>
+                    <div class="ba-pane ba-before"><img src="public/images/mastersportal/CurrentArticlesPage.png" alt="The current featured articles area: a short row of article cards beside a list of article topics and two partner promotions" width="1272" height="900" loading="eager"></div>
+                    <div class="ba-pane ba-after"><img src="public/images/mastersportal/FinalArticlesDesign2.png" alt="The redesigned articles page with a navigation bar, a filter menu, a large featured article, smaller article cards and ad spaces" width="789" height="503" loading="eager"></div>
+                    <span class="ba-chip ba-chip-before">Before</span>
+                    <span class="ba-chip ba-chip-after">After</span>
+                    <input type="range" class="ba-range" min="0" max="100" value="50" aria-label="Compare the current and redesigned featured articles: drag to reveal the redesign">
+                    <div class="ba-handle" aria-hidden="true"></div>
+                </div>
+                <p class="mt-4 text-ink-soft text-sm">Before: featured articles sit beside a topics list and partner promotions. After: a filter menu, a navigation bar and a larger featured article.</p>
+            </div>
+            <div id="ba-panel-1" role="tabpanel" aria-labelledby="ba-tab-1" data-ba-panel>
+                <div class="ba" data-ba>
+                    <div class="ba-pane ba-before"><img src="public/images/mastersportal/CurrentArticlesPage2.png" alt="The current recent articles section: a grid of six image cards with long text" width="1028" height="931" loading="lazy"></div>
+                    <div class="ba-pane ba-after"><img src="public/images/mastersportal/FinalArticlesDesign3.png" alt="The redesigned recent articles section: a subscription banner, an ad space and a slideshow of articles" width="790" height="575" loading="lazy"></div>
+                    <span class="ba-chip ba-chip-before">Before</span>
+                    <span class="ba-chip ba-chip-after">After</span>
+                    <input type="range" class="ba-range" min="0" max="100" value="50" aria-label="Compare the current and redesigned recent articles: drag to reveal the redesign">
+                    <div class="ba-handle" aria-hidden="true"></div>
+                </div>
+                <p class="mt-4 text-ink-soft text-sm">Before: a grid of long text cards. After: a subscription banner and a slideshow of recent articles.</p>
+            </div>
+            <div id="ba-panel-2" role="tabpanel" aria-labelledby="ba-tab-2" data-ba-panel>
+                <div class="ba" data-ba>
+                    <div class="ba-pane ba-before"><img src="public/images/mastersportal/CurrentArticlesPage3.png" alt="The current more articles section: a plain list of article titles" width="1007" height="885" loading="lazy"></div>
+                    <div class="ba-pane ba-after"><img src="public/images/mastersportal/FinalArticlesDesign.png" alt="The redesigned more articles section: article cards with a category drop-down and ad spaces" width="792" height="649" loading="lazy"></div>
+                    <span class="ba-chip ba-chip-before">Before</span>
+                    <span class="ba-chip ba-chip-after">After</span>
+                    <input type="range" class="ba-range" min="0" max="100" value="50" aria-label="Compare the current and redesigned more articles: drag to reveal the redesign">
+                    <div class="ba-handle" aria-hidden="true"></div>
+                </div>
+                <p class="mt-4 text-ink-soft text-sm">Before: a plain list of titles. After: article cards with a category drop-down.</p>
+            </div>
+            </div>
+
+            <h3 class="text-xl font-heading font-medium text-ink mb-6">Functions and UI elements</h3>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="card" data-reveal>
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Pop-up pages</h3>
+                    <p class="text-ink-soft text-sm">A pop-up function replaces ordinary page navigation. A more interactive pattern was my first intention, and I chose it as an engagement feature of the page.</p>
+                </div>
+                <div class="card" data-reveal>
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Comments</h3>
+                    <p class="text-ink-soft text-sm">Users can click "Comments / Leave a comment" to open a page where they can leave their feedback or read comments from other users.</p>
+                </div>
+                <div class="card" data-reveal>
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Article content page</h3>
+                    <p class="text-ink-soft text-sm">Clicking an article takes users to its content page.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- More sections will be added here as the content arrives -->
+
+    <!-- Reflection -->
+    <section id="reflection" class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Reflection</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-8">Working with a real client</h2>
+            <div class="grid md:grid-cols-2 gap-10 lg:gap-16">
+                <div class="prose-measure space-y-4">
+                    <p class="text-ink-soft">Working for a client can be stressful, but the Studyportals team made it a positive and encouraging experience. They were always available for questions and meetings, and the official sessions gave me insights that helped me organise my work and ideas into a meaningful product.</p>
+                    <p class="text-ink-soft">What drew me to the brand was its purpose. After the CEO studied in a foreign country, he realised that many students are afraid to go abroad because they can&rsquo;t find proper information about living costs and other important topics. Meeting him at the final presentation made me want to put my help behind that goal.</p>
+                    <p class="text-ink-soft">The project exceeded my expectations, from the collaboration with the client and the lecturer&rsquo;s support to the research and design phases.</p>
+                </div>
+                <ul class="space-y-4">
+                    <li class="card" data-reveal>
+                        <p class="text-ink font-medium mb-1">Serve the client and the user</p>
+                        <p class="text-ink-soft text-sm">The hardest part was meeting the client&rsquo;s needs and the users&rsquo; needs at the same time. Next time I will start by building a good communication model with the client.</p>
+                    </li>
+                    <li class="card" data-reveal>
+                        <p class="text-ink font-medium mb-1">Look back when you are stuck</p>
+                        <p class="text-ink-soft text-sm">With my first low-fidelity prototypes I got stuck. I went back and repeated the process I used in the research, and kept changing my concepts until I had a plan I believed in.</p>
+                    </li>
+                    <li class="card" data-reveal>
+                        <p class="text-ink font-medium mb-1">Adapt the plan</p>
+                        <p class="text-ink-soft text-sm">I learned to adapt my research plan into a product that represents its outcome, and to work with significant time pressure.</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <dialog id="lightbox" class="lightbox" aria-label="Enlarged page">
+        <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close">&times;</button>
+        <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" class="block max-h-[85vh] max-w-[92vw] rounded-md bg-white">
+    </dialog>
+
+    <!-- Footer -->
+    <footer class="bg-panel text-panel-text py-12">
+        <div class="site-container">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="font-heading font-medium text-xl mb-4 text-panel-text">Paris Zachariadis</h3>
+                    <p class="text-panel-text opacity-80">Creating meaningful digital experiences through thoughtful design.</p>
+                </div>
+                <div>
+                    <h3 class="font-heading font-medium text-lg mb-4 text-panel-text">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-panel-text opacity-80 hover:opacity-100 transition">Home</a></li>
+                        <li><a href="about.html" class="text-panel-text opacity-80 hover:opacity-100 transition">About</a></li>
+                        <li><a href="resume.html" class="text-panel-text opacity-80 hover:opacity-100 transition">Resume</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-heading font-medium text-lg mb-4 text-panel-text">Connect</h3>
+                    <ul class="space-y-2">
+                        <li><a href="https://www.linkedin.com/in/paris-zachariadis/" target="_blank" rel="noopener noreferrer" class="text-panel-text opacity-80 hover:opacity-100 transition">LinkedIn</a></li>
+                        <li><a href="https://www.linkedin.com/in/paris-zachariadis/" data-m="cGFyaHMxNzdAZ21haWwuY29t" class="text-panel-text opacity-80 hover:opacity-100 transition">Email</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-white/10 text-center">
+                <p class="text-panel-text opacity-70 text-sm">&copy; 2026 Paris Zachariadis. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            mobileMenuButton.setAttribute('aria-expanded', String(!isHidden));
+        });
+
+        // ---- Scroll reveals ----
+        const motionOk = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const revealEls = document.querySelectorAll('[data-reveal]');
+        if (motionOk && 'IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+            }, { threshold: 0.15 });
+            revealEls.forEach((el, i) => {
+                el.classList.add('reveal');
+                el.style.transitionDelay = ((i % 3) * 90) + 'ms';
+                io.observe(el);
+            });
+        }
+        // ---- Persona flip cards ----
+        document.querySelectorAll('[data-flip]').forEach(card => {
+            const front = card.querySelector('[data-face="front"]');
+            const back = card.querySelector('[data-face="back"]');
+            const setFace = (flipped) => {
+                card.classList.toggle('is-flipped', flipped);
+                front.toggleAttribute('inert', flipped); front.setAttribute('aria-hidden', String(flipped));
+                back.toggleAttribute('inert', !flipped); back.setAttribute('aria-hidden', String(!flipped));
+            };
+            back.setAttribute('inert', '');
+            card.querySelectorAll('[data-flip-btn]').forEach(btn => btn.addEventListener('click', () => {
+                const next = !card.classList.contains('is-flipped');
+                setFace(next);
+                (next ? back : front).querySelector('button').focus();
+            }));
+        });
+        // ---- Before / after: tabs for the three sections of the articles page ----
+        document.querySelectorAll('[data-ba-set]').forEach(set => {
+            const tabsEl = set.querySelector('[data-ba-tabs]');
+            const tabs = Array.from(tabsEl.querySelectorAll('[role="tab"]'));
+            const panels = Array.from(set.querySelectorAll('[data-ba-panel]'));
+            tabsEl.classList.remove('hidden'); tabsEl.classList.add('flex');
+            const show = i => {
+                tabs.forEach((t, j) => t.setAttribute('aria-selected', String(i === j)));
+                panels.forEach((p, j) => { p.hidden = i !== j; });
+            };
+            tabs.forEach((t, i) => t.addEventListener('click', () => show(i)));
+            show(0);
+        });
+        // ---- Before / after slider ----
+        document.querySelectorAll('[data-ba]').forEach(ba => {
+            const range = ba.querySelector('.ba-range');
+            const update = () => ba.style.setProperty('--pos', range.value + '%');
+            range.addEventListener('input', update); update();
+        });
+        // ---- Carousels (one script serves every [data-carousel] on the page) ----
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+        document.querySelectorAll('[data-carousel]').forEach(carousel => {
+            const track = carousel.querySelector('[data-carousel-track]');
+            const slideEls = Array.from(track.children);
+            const prevBtn = carousel.querySelector('[data-carousel-prev]');
+            const nextBtn = carousel.querySelector('[data-carousel-next]');
+            const captionEl = carousel.querySelector('[data-carousel-caption]');
+            const countEl = carousel.querySelector('[data-carousel-count]');
+            const dotEls = Array.from(carousel.querySelectorAll('.carousel-dot'));
+            let current = 0;
+
+            function goTo(i) {
+                const target = Math.max(0, Math.min(slideEls.length - 1, i));
+                track.scrollTo({ left: target * track.clientWidth, behavior: reduceMotion.matches ? 'auto' : 'smooth' });
+            }
+
+            function update() {
+                current = Math.round(track.scrollLeft / track.clientWidth);
+                captionEl.textContent = slideEls[current].dataset.caption;
+                countEl.textContent = (current + 1) + ' / ' + slideEls.length;
+                prevBtn.disabled = current === 0;
+                nextBtn.disabled = current === slideEls.length - 1;
+                dotEls.forEach((dot, i) => {
+                    const active = i === current;
+                    dot.classList.toggle('w-6', active);
+                    dot.classList.toggle('bg-accent-deep', active);
+                    dot.classList.toggle('w-2.5', !active);
+                    dot.classList.toggle('bg-line', !active);
+                    if (active) { dot.setAttribute('aria-current', 'true'); } else { dot.removeAttribute('aria-current'); }
+                });
+            }
+
+            track.addEventListener('scroll', () => window.requestAnimationFrame(update));
+            prevBtn.addEventListener('click', () => goTo(current - 1));
+            nextBtn.addEventListener('click', () => goTo(current + 1));
+            dotEls.forEach((dot, i) => dot.addEventListener('click', () => goTo(i)));
+            track.addEventListener('keydown', event => {
+                if (event.key === 'ArrowRight') { event.preventDefault(); goTo(current + 1); }
+                if (event.key === 'ArrowLeft') { event.preventDefault(); goTo(current - 1); }
+            });
+            window.addEventListener('resize', () => { track.scrollLeft = current * track.clientWidth; });
+            update();
+        });
+        // ---- Enlarge a page in a lightbox ----
+        const lightbox = document.getElementById('lightbox');
+        if (lightbox && typeof lightbox.showModal === 'function') {
+            const lbImg = document.getElementById('lightbox-img');
+            let opener = null;
+            document.querySelectorAll('[data-zoom]').forEach(btn => btn.addEventListener('click', () => {
+                opener = btn; lbImg.src = btn.dataset.full; lbImg.alt = btn.dataset.alt; lightbox.showModal();
+            }));
+            lightbox.addEventListener('click', e => { if (e.target !== lbImg) lightbox.close(); });
+            lightbox.addEventListener('close', () => { if (opener) opener.focus(); });
+        } else {
+            document.querySelectorAll('[data-zoom]').forEach(btn => btn.addEventListener('click', () => window.open(btn.dataset.full, '_blank', 'noopener')));
+        }
+        // ---- Vertical timeline: the line fills as the visitor scrolls ----
+        document.querySelectorAll('[data-timeline]').forEach(tl => {
+            if (!motionOk) { tl.style.setProperty('--tl', '100%'); return; }
+            let queued = false;
+            const draw = () => {
+                queued = false;
+                const r = tl.getBoundingClientRect(), vh = window.innerHeight;
+                const p = Math.min(1, Math.max(0, (vh * 0.6 - r.top) / r.height));
+                tl.style.setProperty('--tl', (p * 100) + '%');
+            };
+            const queue = () => { if (!queued) { queued = true; requestAnimationFrame(draw); } };
+            window.addEventListener('scroll', queue, { passive: true }); window.addEventListener('resize', queue); draw();
+        });
+    </script>
+</body>
+</html>

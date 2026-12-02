@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paris Zachariadis | UX Designer & IT Technician</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#F6EFE3">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Paris Zachariadis">
+    <meta property="og:title" content="Paris Zachariadis | UX Designer & IT Technician">
+    <meta property="og:description" content="Portfolio of Paris, a UX designer and IT technician who combines user-centred design with technical problem-solving to build clear, human digital experiences.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://pariszach.github.io/">
+    <meta property="og:url" content="https://pariszach.github.io/">
+    <meta property="og:image" content="https://pariszach.github.io/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="https://pariszach.github.io/og-image.png">
+    <meta name="description" content="Portfolio of Paris, a UX designer and IT technician who combines user-centred design with technical problem-solving to build clear, human digital experiences.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="tailwind.css">
+    <script src="portfolio-game.js" defer></script>
+    <script src="site.js" defer></script>
+</head>
+<body class="bg-canvas text-ink-soft">
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-canvas border-b border-line">
+        <div class="site-container flex items-center justify-between h-16">
+            <a href="index.html" class="font-heading font-medium text-ink text-xl no-underline hover:text-accent-deep transition">Paris Zachariadis</a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="text-ink font-medium">Home</a>
+                <a href="about.html" class="text-ink-soft hover:text-ink transition">About</a>
+                <a href="resume.html" class="text-ink-soft hover:text-ink transition">Resume</a>
+                <a href="#contact" class="text-ink-soft hover:text-ink transition">Contact</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-ink-soft hover:text-ink hover:bg-soft transition-colors" aria-label="Toggle menu" aria-controls="mobile-menu" aria-expanded="false">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-canvas border-t border-line">
+            <div class="px-4 py-3 space-y-2">
+                <a href="index.html" class="block px-3 py-2 text-ink font-medium rounded-md hover:bg-soft transition-colors">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">About</a>
+                <a href="resume.html" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">Resume</a>
+                <a href="#contact" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">UX Designer & IT Technician</p>
+            <h1 class="mb-6">
+                <span class="text-xl md:text-2xl font-heading font-medium text-ink-soft block mb-4">Hi, I'm Paris.</span>
+                <span class="text-hero font-heading font-medium text-ink block leading-tight" style="max-width: 90%;">
+                    I turn complex systems into experiences people <span class="butter-highlight">enjoy using</span>.
+                </span>
+            </h1>
+            <div class="prose-measure mb-8">
+                <p class="text-ink-soft text-lg">
+                    With 4+ years of user-centred design and a background in servers, cloud, and user support, I connect what people need with what technology can actually deliver.
+                </p>
+            </div>
+            <div class="flex flex-wrap gap-4">
+                <a href="#case-studies" class="btn inline-flex">
+                    View my work
+                </a>
+                <a href="resume.html" class="btn btn-ghost inline-flex">
+                    Read my resume
+                </a>
+            </div>
+
+            <!-- Choose your path -->
+            <div class="mt-14 pt-10 border-t border-line" id="choose-path">
+                <p class="text-accent-deep font-semibold mb-6 text-sm uppercase tracking-wide">Choose your path</p>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="card flex flex-col">
+                        <span class="tag mb-4 self-start">About 2 minutes</span>
+                        <h2 class="text-xl font-heading font-medium text-ink mb-2">Quick tour</h2>
+                        <p class="text-ink-soft mb-6">Three highlight projects and my resume, one step at a time. A Next button is always within reach.</p>
+                        <a href="beam.html?tour=1" data-start-tour class="btn mt-auto self-start">Start the quick tour</a>
+                    </div>
+                    <div class="card flex flex-col">
+                        <span class="tag mb-4 self-start">At your own pace</span>
+                        <h2 class="text-xl font-heading font-medium text-ink mb-2">Explore everything</h2>
+                        <p class="text-ink-soft mb-6">Browse every project freely. If you like, earn XP and badges as you read and try things out. It is optional and stays in your browser.</p>
+                        <a href="#case-studies" class="btn btn-ghost mt-auto self-start">Explore the work</a>
+                    </div>
+                </div>
+
+                <!-- Optional game -->
+                <div class="sb-launch mt-8 flex flex-wrap items-center gap-5 rounded-lg px-6 py-5 no-print">
+                    <span class="sb-launch-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="1.5" y="10.5" width="21" height="4.5" rx="2.25" transform="rotate(-28 12 12.75)"/><path d="M9.5 10.2 L9.2 7.2 M14.5 8 L14.2 5"/></svg>
+                    </span>
+                    <div class="flex-1" style="min-width: 14rem;">
+                        <p class="sb-launch-title">Need a break?</p>
+                        <p class="sb-launch-text">Ride a short snowboard run through my projects. It is totally optional.</p>
+                    </div>
+                    <button type="button" id="open-snowboard" data-open-snowboard class="btn">Take a snowboard break</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">About me</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-8">Designer by training, technician by instinct</h2>
+            <div class="prose-measure mb-12">
+                <p class="text-ink-soft mb-4">
+                    I'm a UX and web designer with an IT technician's habits. I studied CMD/UX Design at The Hague University of Applied Sciences, and I've spent my career moving between design and the systems behind it: servers, cloud administration, APIs, and the people who rely on them every day.
+                </p>
+                <p class="text-ink-soft mb-4">
+                    That mix shapes how I work. I start with research and real user needs, then make sure the solution is something a team can build, run, and maintain. I've redesigned websites and learning platforms, improved advertising landing pages, and designed an interactive hydrogen exhibition for Shell and Kraaijvanger.
+                </p>
+                <p class="text-ink-soft">
+                    I'm happiest working with teams that care about the same thing: efficient, useful products that feel good to use.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="card">
+                    <p class="text-ink-faint text-sm mb-2">Experience</p>
+                    <p class="text-ink font-medium">4+ years in user-centred design</p>
+                </div>
+                <div class="card">
+                    <p class="text-ink-faint text-sm mb-2">Education</p>
+                    <p class="text-ink font-medium">B.A.Sc. CMD/UX Design, The Hague University of Applied Sciences</p>
+                </div>
+                <div class="card">
+                    <p class="text-ink-faint text-sm mb-2">Currently</p>
+                    <p class="text-ink font-medium">IT/UX Designer at EJR Quartz</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What I Do Section -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">What I do</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-8">Where design and technology meet</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="card">
+                    <h3 class="text-xl font-heading font-medium text-ink mb-3">UX and UI design</h3>
+                    <p class="text-ink-soft">User research, wireframing, prototyping, and interface design in Figma, from first sketches to tested, polished screens.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-heading font-medium text-ink mb-3">Web and learning platforms</h3>
+                    <p class="text-ink-soft">Website redesigns and learning platform work, including LMS365 remodeling and course design for SES Satellites.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-heading font-medium text-ink mb-3">IT, cloud, and integrations</h3>
+                    <p class="text-ink-soft">Server configuration, cloud administration, API integration, and user support, so designs hold up in the real world.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Selected Experience Section -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Selected experience</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-8">Experience highlights</h2>
+            <div class="space-y-6">
+                <div class="card">
+                    <h3 class="text-xl font-heading font-medium text-ink mb-2">SES Satellites</h3>
+                    <p class="text-ink-faint text-sm mb-2">IT/UX/UI Engineer</p>
+                    <p class="text-ink-soft mb-4">Website redesign, LMS365 remodeling, and the BEAM learning platform redesign.</p>
+                    <a href="beam.html" class="text-accent-deep hover:underline">View the case study →</a>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-heading font-medium text-ink mb-2">Shell & Kraaijvanger</h3>
+                    <p class="text-ink-faint text-sm mb-2">UX Designer (freelance)</p>
+                    <p class="text-ink-soft">Designed an engaging, interactive hydrogen production exhibition for a shared space.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-heading font-medium text-ink mb-2">PA Group</h3>
+                    <p class="text-ink-faint text-sm mb-2">UX/UI Designer</p>
+                    <p class="text-ink-soft">Researched and redesigned the website of a company working across AI, real estate, e-commerce, and technology.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section id="case-studies" class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Selected work</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-4">Case studies</h2>
+            <p class="text-ink-soft mb-12 max-w-2xl">A closer look at how I research, design, and test. Each project walks through the problem, the process, and the outcome.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8" id="case-studies-grid">
+                <!-- Published case study 1 (featured, full width) - BEAM -->
+                <a href="beam.html" data-case-study class="group md:col-span-2 rounded-lg border border-line bg-surface shadow-sm transition duration-300 ease-soft hover:-translate-y-1 hover:shadow-md overflow-hidden no-underline">
+                    <div class="md:flex h-full">
+                        <div class="md:w-[55%] aspect-[16/10] md:aspect-auto overflow-hidden">
+                            <img src="public/images/beam/Home1.png" alt="Redesigned BEAM home page with a rocket launch image and the headline 'Learn with the professionals, stay always connected'" class="w-full h-full object-cover object-left-top">
+                        </div>
+                        <div class="md:w-[45%] p-8 md:p-10 flex flex-col justify-center">
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="tag">Learning Platform</span>
+                                <span class="tag">Redesign</span>
+                            </div>
+                            <h3 class="text-2xl font-heading font-medium text-ink mb-3 group-hover:text-accent-deep transition-colors">BEAM for SES Satellites</h3>
+                            <p class="text-ink-soft mb-4">Redesigning an internal learning platform for SES Satellites to improve engagement and the learning experience.</p>
+                            <div class="flex flex-wrap gap-x-6 gap-y-1 text-ink-soft text-sm mb-5">
+                                <span>Role: UX Designer (Bachelor's thesis)</span>
+                                <span>Timeline: 75 days</span>
+                            </div>
+                            <span class="inline-flex items-center text-ink font-medium group-hover:text-accent-deep transition-colors">
+                                View case study
+                                <svg class="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                                </svg>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <!-- Published case study 2 - Mastersportal -->
+                <a href="mastersportal.html" data-case-study class="group rounded-lg border border-line bg-surface shadow-sm transition duration-300 ease-soft hover:-translate-y-1 hover:shadow-md overflow-hidden no-underline">
+                    <div class="aspect-[16/10] overflow-hidden bg-soft">
+                        <img src="public/images/mastersportal/MasterPortal_Thumbnail.png" alt="The Mastersportal home page with the headline 'Accept the challenge', a search bar and a grid of study disciplines" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="tag">Student portal</span>
+                            <span class="tag">Redesign</span>
+                        </div>
+                        <h3 class="text-xl font-heading font-medium text-ink mb-3 group-hover:text-accent-deep transition-colors">Mastersportal for Studyportals</h3>
+                        <p class="text-ink-soft mb-4">Redesigning the article and overview pages so students can compare master&rsquo;s degrees with confidence.</p>
+                        <div class="flex flex-wrap gap-x-6 gap-y-1 text-ink-soft text-sm mb-5">
+                            <span>Role: UX Designer</span>
+                            <span>Timeline: 1.5 months</span>
+                        </div>
+                        <span class="inline-flex items-center text-ink font-medium group-hover:text-accent-deep transition-colors">
+                            View case study
+                            <svg class="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+                <!-- Published case study 3 - DOULA -->
+                <a href="doula.html" data-case-study class="group rounded-lg border border-line bg-surface shadow-sm transition duration-300 ease-soft hover:-translate-y-1 hover:shadow-md overflow-hidden no-underline">
+                    <div class="aspect-[16/10] overflow-hidden flex justify-center items-start pt-8" style="background-color: #E4DABD;">
+                        <img src="public/images/doula/Intro5.png" alt="The DOULA background music screen, with a choice of music type and tone and options to buy more music" width="780" height="1688" class="block w-[46%] h-auto bg-white shadow-lg transition duration-500 group-hover:-translate-y-1" style="border-radius: 1.5rem 1.5rem 0 0; border: 5px solid var(--color-ink); border-bottom: 0;" loading="lazy">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="tag">Mobile app</span>
+                            <span class="tag">UX and UI design</span>
+                        </div>
+                        <h3 class="text-xl font-heading font-medium text-ink mb-3 group-hover:text-accent-deep transition-colors">DOULA maternity app</h3>
+                        <p class="text-ink-soft mb-4">Redesigning a maternity app so new mothers can track their contractions and symptoms, and feel supported.</p>
+                        <div class="flex flex-wrap gap-x-6 gap-y-1 text-ink-soft text-sm mb-5">
+                            <span>Role: UX and UI Designer</span>
+                            <span>Timeline: 2 weeks</span>
+                        </div>
+                        <span class="inline-flex items-center text-ink font-medium group-hover:text-accent-deep transition-colors">
+                            View case study
+                            <svg class="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+                <!-- Published case study 4 - Yield farming research -->
+                <a href="yield-farming.html" data-case-study class="group rounded-lg border border-line bg-surface shadow-sm transition duration-300 ease-soft hover:-translate-y-1 hover:shadow-md overflow-hidden no-underline">
+                    <div class="aspect-[16/10] overflow-hidden bg-soft">
+                        <img src="public/images/yield-farming/Home1.png" alt="A DeFi borrowing interface with a collateral deposit form on the left and an open position summary on the right" width="585" height="553" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="tag">Research</span>
+                            <span class="tag">Blockchain</span>
+                        </div>
+                        <h3 class="text-xl font-heading font-medium text-ink mb-3 group-hover:text-accent-deep transition-colors">Yield farming and its strategies</h3>
+                        <p class="text-ink-soft mb-4">A research paper explaining yield farming, the strategies behind it, and the risks and rewards of each.</p>
+                        <div class="flex flex-wrap gap-x-6 gap-y-1 text-ink-soft text-sm mb-5">
+                            <span>Role: UX Researcher</span>
+                            <span>Timeline: 3 months</span>
+                        </div>
+                        <span class="inline-flex items-center text-ink font-medium group-hover:text-accent-deep transition-colors">
+                            View case study
+                            <svg class="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+                <!-- Published case study 5 - ESA Rosetta exhibition -->
+                <a href="esa-rosetta.html" data-case-study class="group rounded-lg border border-line bg-surface shadow-sm transition duration-300 ease-soft hover:-translate-y-1 hover:shadow-md overflow-hidden no-underline">
+                    <div class="aspect-[16/10] overflow-hidden bg-black flex items-center">
+                        <img src="public/images/esa-rosetta/Hero1.png" alt="The header of the 10 years since Rosetta exhibition page over a close-up of the comet's surface" width="1303" height="381" class="block w-full h-auto transition duration-500 group-hover:scale-[1.03]" loading="lazy">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="tag">Web design</span>
+                            <span class="tag">Online exhibition</span>
+                        </div>
+                        <h3 class="text-xl font-heading font-medium text-ink mb-3 group-hover:text-accent-deep transition-colors">10 years since Rosetta</h3>
+                        <p class="text-ink-soft mb-4">An online exhibition for the European Space Agency, sharing the human side of the Rosetta mission.</p>
+                        <div class="flex flex-wrap gap-x-6 gap-y-1 text-ink-soft text-sm mb-5">
+                            <span>Role: UX Designer and Web Developer</span>
+                            <span>Timeline: 30 days</span>
+                        </div>
+                        <span class="inline-flex items-center text-ink font-medium group-hover:text-accent-deep transition-colors">
+                            View case study
+                            <svg class="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+                <!-- Placeholder cards are added here by the script at the bottom of the page -->
+            </div>
+        </div>
+    </section>
+
+    <!-- More work: lighter project showcases -->
+    <section id="more-work" class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">More work</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-4">Other projects</h2>
+            <p class="text-ink-soft mb-12 max-w-2xl">Smaller projects, shown with the final result and the key decisions behind it.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8" id="more-work-grid">
+                <!-- Project 1 - Drone delivery loyalty app -->
+                <a href="drone-app.html" class="group rounded-lg border border-line bg-surface shadow-sm transition duration-300 ease-soft hover:-translate-y-1 hover:shadow-md overflow-hidden no-underline">
+                    <div class="aspect-[16/10] overflow-hidden flex justify-center items-start pt-8 bg-canvas">
+                        <img src="public/images/drone-app/Drone1.png" alt="The drone app: a live map of a drone in flight with a reward balance and tier progress" width="828" height="1466" class="block w-[46%] h-auto bg-white shadow-lg transition duration-500 group-hover:-translate-y-1" style="border-radius: 1.5rem 1.5rem 0 0; border: 5px solid var(--color-ink); border-bottom: 0;" loading="lazy" onerror="this.style.display='none'">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="tag">Project</span>
+                            <span class="tag">Mobile app</span>
+                        </div>
+                        <h3 class="text-xl font-heading font-medium text-ink mb-3 group-hover:text-accent-deep transition-colors">Drone delivery loyalty app</h3>
+                        <p class="text-ink-soft mb-4">A rewards app for a drone shipping company, designed for doctors and health workers who send medical products.</p>
+                        <div class="flex flex-wrap gap-x-6 gap-y-1 text-ink-soft text-sm mb-5">
+                            <span>Role: UX Designer</span>
+                            <span>Timeline: 1 month</span>
+                        </div>
+                        <span class="inline-flex items-center text-ink font-medium group-hover:text-accent-deep transition-colors">
+                            View project
+                            <svg class="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+                <!-- Project 2 - Pixelated landing page -->
+                <a href="pixel-game.html" class="group rounded-lg border border-line bg-surface shadow-sm transition duration-300 ease-soft hover:-translate-y-1 hover:shadow-md overflow-hidden no-underline">
+                    <div class="aspect-[16/10] overflow-hidden flex items-center" style="background-color:#11192C">
+                        <img src="public/images/pixel-game/Pix1.png" alt="The pixelated landing page: the headline 'Learn the world by playing through it' next to a pixel scene" width="1334" height="690" class="block w-full h-auto transition duration-500 group-hover:scale-[1.03]" loading="lazy">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="tag">Project</span>
+                            <span class="tag">Client project</span>
+                        </div>
+                        <h3 class="text-xl font-heading font-medium text-ink mb-3 group-hover:text-accent-deep transition-colors">Pixelated landing page for a learning game</h3>
+                        <p class="text-ink-soft mb-4">A gamified landing page that teaches visitors how a learning ecosystem works, with quests, biome maps and XP.</p>
+                        <div class="flex flex-wrap gap-x-6 gap-y-1 text-ink-soft text-sm mb-5">
+                            <span>Role: UX Designer</span>
+                            <span>Timeline: 15 days</span>
+                        </div>
+                        <span class="inline-flex items-center text-ink font-medium group-hover:text-accent-deep transition-colors">
+                            View project
+                            <svg class="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section: dark inset panel as the page anchor -->
+    <section id="contact" class="pb-16 md:pb-24">
+        <div class="site-container">
+            <div class="bg-panel rounded-lg p-8 md:p-14">
+                <p class="text-butter font-semibold mb-4 text-sm uppercase tracking-wide">Let's talk</p>
+                <h2 class="text-3xl md:text-4xl font-heading font-medium text-panel-text mb-6">Have a project or role in mind?</h2>
+                <div class="prose-measure mb-8">
+                    <p class="text-panel-text opacity-80 text-lg">
+                        I'm always interested in teams building thoughtful digital products. Send me a message or find me on LinkedIn.
+                    </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-6">
+                    <a href="https://www.linkedin.com/in/paris-zachariadis/" data-m="cGFyaHMxNzdAZ21haWwuY29t" class="btn inline-flex">Get in touch</a>
+                    <a href="https://www.linkedin.com/in/paris-zachariadis/" target="_blank" rel="noopener noreferrer" class="text-panel-text underline underline-offset-4 hover:opacity-80 transition">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-panel text-panel-text py-12">
+        <div class="site-container">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="font-heading font-medium text-xl mb-4 text-panel-text">Paris Zachariadis</h3>
+                    <p class="text-panel-text opacity-80">Creating meaningful digital experiences through thoughtful design.</p>
+                </div>
+                <div>
+                    <h3 class="font-heading font-medium text-lg mb-4 text-panel-text">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-panel-text opacity-80 hover:opacity-100 transition">Home</a></li>
+                        <li><a href="about.html" class="text-panel-text opacity-80 hover:opacity-100 transition">About</a></li>
+                        <li><a href="resume.html" class="text-panel-text opacity-80 hover:opacity-100 transition">Resume</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-heading font-medium text-lg mb-4 text-panel-text">Connect</h3>
+                    <ul class="space-y-2">
+                        <li><a href="https://www.linkedin.com/in/paris-zachariadis/" target="_blank" rel="noopener noreferrer" class="text-panel-text opacity-80 hover:opacity-100 transition">LinkedIn</a></li>
+                        <li><a href="https://www.linkedin.com/in/paris-zachariadis/" data-m="cGFyaHMxNzdAZ21haWwuY29t" class="text-panel-text opacity-80 hover:opacity-100 transition">Email</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-white/10 text-center">
+                <p class="text-panel-text opacity-70 text-sm">&copy; 2026 Paris Zachariadis. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ---- Mobile menu toggle ----
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            mobileMenuButton.setAttribute('aria-expanded', String(!isHidden));
+        });
+
+        // ---- Reveal on scroll (applies to any element with class "reveal") ----
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealOnScroll = () => {
+            const windowHeight = window.innerHeight;
+            revealElements.forEach(element => {
+                if (element.getBoundingClientRect().top < windowHeight - 150) {
+                    element.classList.add('visible');
+                }
+            });
+        };
+        window.addEventListener('scroll', revealOnScroll);
+        window.addEventListener('load', revealOnScroll);
+
+        // ---- Case study placeholders ----
+        // TOTAL_CASE_STUDIES = total cards shown (published + placeholders).
+        // Raise this as new case studies are planned. Final target: 5.
+        // When you publish a new case study, add its card to the grid with the
+        // attribute data-case-study, and one placeholder disappears automatically.
+        const TOTAL_CASE_STUDIES = 5;
+
+        const grid = document.getElementById('case-studies-grid');
+        const published = grid.querySelectorAll('[data-case-study]').length;
+        const placeholderCount = Math.max(0, TOTAL_CASE_STUDIES - published);
+
+        // The first published card is featured (full width). Every other card
+        // sits in two columns. If that leaves an odd number, the last card spans both.
+        const regularCards = Math.max(0, published - 1) + placeholderCount;
+
+        for (let i = 0; i < placeholderCount; i++) {
+            const isLast = i === placeholderCount - 1;
+            const spansFull = isLast && regularCards % 2 === 1;
+
+            const card = document.createElement('div');
+            card.className = 'rounded-lg border border-line bg-surface shadow-sm overflow-hidden cursor-default' + (spansFull ? ' md:col-span-2' : '');
+            card.innerHTML = `
+                <div class="relative bg-soft aspect-[16/9] ${spansFull ? 'md:aspect-[21/9]' : ''}">
+                    <span class="tag absolute top-4 left-4">Coming soon</span>
+                </div>
+                <div class="p-8">
+                    <h3 class="text-xl font-heading font-normal text-ink-soft mb-3">Project Title</h3>
+                    <p class="text-ink-soft">A new case study is on its way.</p>
+                </div>
+            `;
+            grid.appendChild(card);
+        }
+
+        // ---- Gentle scroll to in-page links (View my work, Contact) ----
+        // Eases in and out over about a second instead of jumping.
+        // People who prefer reduced motion get the normal instant jump.
+        (function () {
+            const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+            const nav = document.querySelector('nav');
+            let frame = null;
+            const stop = () => { if (frame) { cancelAnimationFrame(frame); frame = null; } };
+            const ease = t => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+
+            document.querySelectorAll('a[href^="#"]').forEach(link => {
+                const id = link.getAttribute('href');
+                if (id.length < 2) return;
+                link.addEventListener('click', event => {
+                    const target = document.querySelector(id);
+                    if (!target || reduce.matches) return;
+                    event.preventDefault();
+                    stop();
+                    const offset = nav ? nav.offsetHeight : 0;
+                    const start = window.scrollY;
+                    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+                    const end = Math.min(maxScroll, Math.max(0, target.getBoundingClientRect().top + start - offset));
+                    const distance = end - start;
+                    const duration = Math.min(1400, Math.max(700, Math.abs(distance) * 0.9));
+                    const began = performance.now();
+                    const step = now => {
+                        const t = Math.min(1, (now - began) / duration);
+                        window.scrollTo(0, start + distance * ease(t));
+                        if (t < 1) { frame = requestAnimationFrame(step); }
+                        else {
+                            frame = null;
+                            history.pushState(null, '', id);
+                            target.setAttribute('tabindex', '-1');
+                            target.focus({ preventScroll: true });
+                        }
+                    };
+                    frame = requestAnimationFrame(step);
+                });
+            });
+            // If the visitor scrolls themselves mid-animation, let them take over.
+            ['wheel', 'touchstart', 'keydown'].forEach(name => window.addEventListener(name, stop, { passive: true }));
+        })();
+    </script>
+</body>
+</html>

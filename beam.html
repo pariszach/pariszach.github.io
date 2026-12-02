@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BEAM: Redesigning an Online Learning Platform | Paris Zachariadis</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#F6EFE3">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Paris Zachariadis">
+    <meta property="og:title" content="BEAM: Redesigning an Online Learning Platform | Paris Zachariadis">
+    <meta property="og:description" content="Case study: a Bachelor's thesis redesign of BEAM, SES Satellites' internal learning platform, covering research, ideation, wireframing, and the final prototype.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://pariszach.github.io/beam.html">
+    <meta property="og:url" content="https://pariszach.github.io/beam.html">
+    <meta property="og:image" content="https://pariszach.github.io/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="https://pariszach.github.io/og-image.png">
+    <meta name="description" content="Case study: a Bachelor's thesis redesign of BEAM, SES Satellites' internal learning platform, covering research, ideation, wireframing, and the final prototype.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="tailwind.css">
+    <script src="portfolio-game.js" defer></script>
+    <script src="site.js" defer></script>
+</head>
+<body class="bg-canvas text-ink-soft">
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-canvas border-b border-line">
+        <div class="site-container flex items-center justify-between h-16">
+            <a href="index.html" class="font-heading font-medium text-ink text-xl no-underline hover:text-accent-deep transition">Paris Zachariadis</a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="text-ink-soft hover:text-ink transition">Home</a>
+                <a href="about.html" class="text-ink-soft hover:text-ink transition">About</a>
+                <a href="resume.html" class="text-ink-soft hover:text-ink transition">Resume</a>
+                <a href="index.html#contact" class="text-ink-soft hover:text-ink transition">Contact</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-ink-soft hover:text-ink hover:bg-soft transition-colors" aria-label="Toggle menu" aria-controls="mobile-menu" aria-expanded="false">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-canvas border-t border-line">
+            <div class="px-4 py-3 space-y-2">
+                <a href="index.html" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">About</a>
+                <a href="resume.html" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">Resume</a>
+                <a href="index.html#contact" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="section bg-surface">
+        <div class="site-container">
+            <div class="max-w-3xl">
+                <a href="index.html#case-studies" class="inline-block mb-6 text-sm no-underline hover:underline">&larr; All case studies</a>
+                <h1 class="text-4xl md:text-5xl leading-tight font-heading font-medium text-ink mb-6">Redesigning an online learning platform for SES Satellites: BEAM</h1>
+                <p class="text-lg text-ink-soft prose-measure mb-8">A Bachelor's thesis redesign of an internal learning platform, focused on engagement and a better learning experience.</p>
+                
+                <!-- Summary -->
+                <div class="grid md:grid-cols-2 gap-6 mt-12">
+                    <div class="text-sm">
+                        <span class="text-ink-faint block mb-1">Role</span>
+                        <span class="text-ink">UX Designer (Bachelor's thesis)</span>
+                    </div>
+                    <div class="text-sm">
+                        <span class="text-ink-faint block mb-1">Client</span>
+                        <span class="text-ink">SES Satellites</span>
+                    </div>
+                    <div class="text-sm">
+                        <span class="text-ink-faint block mb-1">School</span>
+                        <span class="text-ink">The Hague University of Applied Sciences</span>
+                    </div>
+                    <div class="text-sm">
+                        <span class="text-ink-faint block mb-1">Timeline</span>
+                        <span class="text-ink">75 days</span>
+                    </div>
+                    <div class="text-sm">
+                        <span class="text-ink-faint block mb-1">Tools</span>
+                        <span class="text-ink">Figma</span>
+                    </div>
+                    <div class="text-sm">
+                        <span class="text-ink-faint block mb-1">Audience</span>
+                        <span class="text-ink">SES employees and managers, ages 30 to 55</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero Image: full-width band -->
+    <section class="bg-soft" aria-label="Redesigned BEAM screens">
+        <img src="public/images/beam/HeroSectionBEAM.png" alt="Collage of redesigned BEAM screens on laptops, including onboarding, the home page, the course catalogue, and the dashboard" width="1903" height="785" fetchpriority="high" class="block w-full h-[220px] sm:h-[340px] lg:h-[480px] object-cover object-center">
+    </section>
+
+    <!-- Introduction -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Introduction</p>
+            <div class="prose-measure">
+                <p class="text-ink-soft mb-6">After three years studying UX Design at The Hague University of Applied Sciences, I redesigned BEAM, an internal learning platform built by SES Satellites for its employees and managers. The goal of the redesign was to strengthen engagement and improve the overall learning experience across the platform.</p>
+            </div>
+                        <div data-carousel class="mt-10" role="region" aria-roledescription="carousel" aria-label="Screens from the redesigned BEAM platform">
+                <div class="relative max-w-4xl mx-auto overflow-hidden rounded-lg shadow-md">
+                    <div data-carousel-track tabindex="0" class="flex overflow-x-auto snap-x snap-mandatory no-scrollbar" aria-label="Use the arrow keys to move between images">
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="1 of 15: Home page" data-caption="Home page">
+                        <div class="carousel-stage relative aspect-[3/2]">
+                            <img src="public/images/beam/Home1.png" alt="BEAM home page with a rocket launch image and the headline &#x27;Learn with the professionals, stay always connected&#x27;" width="852" height="518" loading="eager" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="2 of 15: Home: courses by category" data-caption="Home: courses by category">
+                        <div class="carousel-stage relative aspect-[3/2]">
+                            <img src="public/images/beam/Home4.png" alt="BEAM home page section &#x27;Courses by category&#x27; with eight category cards, including Core Technology, Satellite Constellation, and Antenna" width="851" height="504" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="3 of 15: Onboarding: welcome and profile" data-caption="Onboarding: welcome and profile">
+                        <div class="carousel-stage relative aspect-[3/2]">
+                            <img src="public/images/beam/Onboarding1.png" alt="BEAM onboarding step 1, a welcome screen asking for a full name and display name, with a Create Dashboard button" width="865" height="624" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="4 of 15: Onboarding: choose an avatar" data-caption="Onboarding: choose an avatar">
+                        <div class="carousel-stage relative aspect-[3/2]">
+                            <img src="public/images/beam/Onboarding3.png" alt="BEAM onboarding step 3, where the learner chooses an avatar from eight illustrated options" width="864" height="623" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="5 of 15: Course catalogue: featured course" data-caption="Course catalogue: featured course">
+                        <div class="carousel-stage relative aspect-[3/2]">
+                            <img src="public/images/beam/CoursePage1.png" alt="BEAM course page with a featured course carousel, a Recommended Courses heading, and a side menu with Language, Core Technology, Constellation, Antenna, and Platforms" width="849" height="434" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="6 of 15: Course catalogue: recommended and popular" data-caption="Course catalogue: recommended and popular">
+                        <div class="carousel-stage relative aspect-[3/2]">
+                            <img src="public/images/beam/CoursePage2.png" alt="BEAM course page with Recommended Courses and Popular Courses carousels, each card showing a photo, course type, and instructor" width="850" height="561" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="7 of 15: Training dashboard" data-caption="Training dashboard">
+                        <div class="carousel-stage relative aspect-[3/2]">
+                            <img src="public/images/beam/TrainingDash1.png" alt="BEAM training dashboard welcoming the learner, with recommended courses, popular courses, and external resources" width="845" height="457" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="8 of 15: Progress overview" data-caption="Progress overview">
+                        <div class="carousel-stage relative aspect-[3/2]">
+                            <img src="public/images/beam/ProgressPage1.png" alt="BEAM progress page with a course progress chart, a daily progress ring at 34 percent, and enrolled course cards with progress bars" width="851" height="677" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="9 of 15: Certificates" data-caption="Certificates">
+                        <div class="carousel-stage relative aspect-[3/2]">
+                            <img src="public/images/beam/CertificatePage1.png" alt="BEAM certifications overview showing two completed courses at 100 percent with certificate buttons, and more certifications to explore" width="848" height="672" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="10 of 15: Plans and growing skills" data-caption="Plans and growing skills">
+                        <div class="carousel-stage relative aspect-[3/2]">
+                            <img src="public/images/beam/PlansPage1.png" alt="BEAM plans page with Plans and Achievements cards and a &#x27;Choose your growing skills&#x27; selection of skill tags" width="851" height="677" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="11 of 15: Assignments, quizzes, and achievements" data-caption="Assignments, quizzes, and achievements">
+                        <div class="carousel-stage relative aspect-[3/2]">
+                            <img src="public/images/beam/QuizesPage1.png" alt="BEAM page listing My Assignments, My Quizzes, and Achievements with hours spent, completed assignments, and courses completed" width="863" height="691" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="12 of 15: Learning paths" data-caption="Learning paths">
+                        <div class="carousel-stage relative aspect-[3/2]">
+                            <img src="public/images/beam/LearningPath1.png" alt="BEAM learning paths page with future paths, a timeframe of upcoming sessions, and progress cards" width="857" height="550" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="13 of 15: Live chat and webinars" data-caption="Live chat and webinars">
+                        <div class="carousel-stage relative aspect-[3/2]">
+                            <img src="public/images/beam/LiveChatPage1.png" alt="BEAM live chat page with a webinar video, a chat panel, and reminders for webinars, courses, and achievements" width="853" height="651" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="14 of 15: Account settings" data-caption="Account settings">
+                        <div class="carousel-stage relative aspect-[3/2]">
+                            <img src="public/images/beam/SettingsPage1.png" alt="BEAM account settings page with toggles for notifications, social media sharing, privacy, and account connectivity" width="844" height="649" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="15 of 15: Podcasts and audio material" data-caption="Podcasts and audio material">
+                        <div class="carousel-stage relative aspect-[3/2]">
+                            <img src="public/images/beam/PodcastPage1.png" alt="BEAM podcasts page with a podcast library and a popular podcasts player" width="862" height="686" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    </div>
+                    <button type="button" data-carousel-prev class="absolute top-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-pill bg-surface text-ink shadow-md transition hover:bg-soft disabled:opacity-40 disabled:cursor-default left-3" aria-label="Previous image"><svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg></button>
+                    <button type="button" data-carousel-next class="absolute top-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-pill bg-surface text-ink shadow-md transition hover:bg-soft disabled:opacity-40 disabled:cursor-default right-3" aria-label="Next image"><svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg></button>
+                </div>
+                <div class="max-w-4xl mx-auto mt-5 flex items-start justify-between gap-4">
+                    <p data-carousel-caption class="text-ink font-medium" aria-live="polite">Home page</p>
+                    <p data-carousel-count class="shrink-0 text-ink-faint text-sm pt-0.5">1 / 15</p>
+                </div>
+                <div class="max-w-4xl mx-auto mt-4 flex flex-wrap items-center gap-2">
+                    <button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-6 bg-accent-deep" aria-label="Go to image 1: Home page" aria-current="true"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 2: Home: courses by category"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 3: Onboarding: welcome and profile"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 4: Onboarding: choose an avatar"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 5: Course catalogue: featured course"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 6: Course catalogue: recommended and popular"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 7: Training dashboard"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 8: Progress overview"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 9: Certificates"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 10: Plans and growing skills"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 11: Assignments, quizzes, and achievements"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 12: Learning paths"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 13: Live chat and webinars"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 14: Account settings"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 15: Podcasts and audio material"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Project overview</p>
+            <div class="prose-measure">
+                <p class="text-ink-soft mb-6">Remote work and the shift to digital services have changed how people spend their time, including how they learn. Many companies now support their employees' and managers' development through dedicated learning platforms rather than traditional training alone. BEAM is SES Satellites' answer to this: a digital platform offering courses and knowledge refreshers to stakeholders across the company.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-4 mt-8">
+                <img src="public/images/beam/context1.png" alt="A team gathered around a white table with laptops, facing a monitor, with colourful sticky notes on the wall behind them" width="538" height="542" loading="lazy" class="w-full h-auto rounded-lg">
+                <img src="public/images/beam/Context2.png" alt="A vintage typewriter with a sheet of paper that reads E-learning" width="540" height="540" loading="lazy" class="w-full h-auto rounded-lg">
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">The problem</p>
+            <div class="card max-w-3xl">
+                <h2 class="text-2xl font-heading font-medium text-ink mb-4">How do we find fresh ways to engage users and deliver an exciting digital learning experience, without losing the sense of fulfilment that comes with traditional education?</h2>
+                <p class="text-ink-soft prose-measure">In other words: how can technology offer the feeling of real, traditional learning to stakeholders who have no learning limitations?</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Goals -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">The goals</p>
+            <div class="prose-measure">
+                <p class="text-ink-soft mb-4">Learning experience, engagement, and usability were the essential factors driving BEAM's redesign. The aim was an online learning platform that connects and maps the learner's experience, grounded in documented user needs, tasks, platform specifications, and a clear style guide.</p>
+                <p class="text-ink-soft">Applying user-centred design practices throughout, the goal was to create an intuitive, delightful, and compelling learning experience, with GUI elements designed to strengthen visualisation, interface clarity, and engagement, ultimately increasing onboarding and unique platform users.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Competitive user research</p>
+            <div class="prose-measure mb-6">
+                <p class="text-ink-soft">A research plan was developed to understand user needs, motivations, and pain points around BEAM. Desk and user research ran alongside each stage of the process to surface the platform's issues and strengths. The research focused on five key areas:</p>
+            </div>
+            <ul class="prose-measure space-y-3 mb-8">
+                <li class="flex items-start gap-3 text-ink-soft">
+                    <span class="text-accent mt-1">•</span>
+                    <span>Identify pain points in the current platform to improve usability and engagement.</span>
+                </li>
+                <li class="flex items-start gap-3 text-ink-soft">
+                    <span class="text-accent mt-1">•</span>
+                    <span>Observe how stakeholders interact with different design choices during learning.</span>
+                </li>
+                <li class="flex items-start gap-3 text-ink-soft">
+                    <span class="text-accent mt-1">•</span>
+                    <span>Examine employee needs against the platform's current functionality to find gaps.</span>
+                </li>
+                <li class="flex items-start gap-3 text-ink-soft">
+                    <span class="text-accent mt-1">•</span>
+                    <span>Identify manager satisfaction and expectations for an enhanced platform.</span>
+                </li>
+                <li class="flex items-start gap-3 text-ink-soft">
+                    <span class="text-accent mt-1">•</span>
+                    <span>Find new trends, best practices, and features worth incorporating into the redesign.</span>
+                </li>
+            </ul>
+            <a href="https://drive.google.com/file/d/1rXML4YNO8-4QGSyQHO1TfgvKwqIaJ6lw/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn inline-flex">View the full research phase<span class="sr-only"> (opens in a new tab)</span></a>
+        </div>
+    </section>
+
+    <!-- Quote 1 -->
+    <section class="section">
+        <div class="site-container">
+            <div class="quote-block max-w-3xl mx-auto">
+                <blockquote class="text-2xl">"The true beauty of online learning is that it lends itself perfectly to your lifestyle. By its very nature, it can fit around you."</blockquote>
+                <p class="mt-4 text-panel-text opacity-80">— Clare Scott</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">The BEAM platform, redesigned</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-6">How it works</h2>
+            <div class="prose-measure">
+                <p class="text-ink-soft mb-4">BEAM is SES Satellites' online learning platform, giving managers and employees access to instructional courses and company information through customised, interactive learning paths that encourage growth inside and outside the workplace.</p>
+                <p class="text-ink-soft">Because SES works with complex, specialised terminology, BEAM also doubles as a living glossary, helping stakeholders stay current as they enroll in satellite mission courses. New webinars are posted every few weeks, turning BEAM into an efficient internal knowledge hub. Above all, it is built to be simple, usable, and engaging, helping learners track their tasks and progress in a way that feels worthwhile.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Concept -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Concept of redesign</p>
+            <div class="prose-measure mb-8">
+                <p class="text-ink-soft mb-4">The redesign is built to motivate stakeholders towards learning opportunities while strengthening their understanding of SES's current and future missions, through a simple, informative digital environment.</p>
+                <p class="text-ink-soft">Research showed that both new and existing learners found BEAM informative and helpful, but also confusing and, at times, uninteresting. In response, the redesign focuses on retaining unique users by combining interactivity, motivation, and usability into one cohesive experience, distributed across three core pages:</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="card">
+                    <span class="tag mb-4 inline-block">Baseline</span>
+                    <h3 class="text-xl font-heading font-medium text-ink mb-2">Home page</h3>
+                    <p class="text-ink-soft text-sm">The entry point and overview of BEAM's content and purpose.</p>
+                </div>
+                <div class="card">
+                    <span class="tag mb-4 inline-block">Motivational fuel</span>
+                    <h3 class="text-xl font-heading font-medium text-ink mb-2">Course catalogue</h3>
+                    <p class="text-ink-soft text-sm">Where learners explore and choose their next learning path.</p>
+                </div>
+                <div class="card">
+                    <span class="tag mb-4 inline-block">Shared overview</span>
+                    <h3 class="text-xl font-heading font-medium text-ink mb-2">Training dashboard</h3>
+                    <p class="text-ink-soft text-sm">An overview of learners organised around a joint learning purpose.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">BEAM features</p>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="card">
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Newsfeed</h3>
+                    <p class="text-ink-soft text-sm">Explore, read, and listen to the newest SES mission updates and future goals from the Home page.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Interactive content</h3>
+                    <p class="text-ink-soft text-sm">Small quizzes and animated information woven through most redesigned pages.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Connectivity</h3>
+                    <p class="text-ink-soft text-sm">Discuss progress with other learners via live chat on the Training dashboard, and check your standing on the Leaderboard.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Personalisation</h3>
+                    <p class="text-ink-soft text-sm">Customise a learning path and choose between learning experiences in the Course catalogue.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Feedback</h3>
+                    <p class="text-ink-soft text-sm">Give clear, detailed input on courses and content to help improve the platform.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Accessibility</h3>
+                    <p class="text-ink-soft text-sm">Access and enroll in courses with ease.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target group -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Target group</p>
+            <div class="prose-measure">
+                <p class="text-ink-soft mb-4">To ground the research, I first identified who BEAM actually serves. As SES is a large-scale company, I focused on two groups, Employees and Managers, as both research participants and the redesign's target audience: people who already use BEAM, or want to for the first time, typically between 30 and 55 years old.</p>
+                <p class="text-ink-soft">These users want an efficient learning experience with a simple, engaging connection to the product. They turn to BEAM for training or to check the company newsfeed, and generally already use online learning platforms elsewhere, which made the research more effective.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Process timeframe</p>
+            <div class="prose-measure mb-8">
+                <p class="text-ink-soft">BEAM's redesign is a Bachelor's thesis project, narrowed into research and design phases across a 75-day period, following a six-month internship as a CMD User Experience Design graduate. The project was communicated in seven parts:</p>
+            </div>
+            <div class="flex flex-wrap gap-3">
+                <span class="sticker">Brainstorming</span>
+                <span class="sticker">Free sketching</span>
+                <span class="sticker">Low-fi wireframing</span>
+                <span class="sticker">Digital wireframing</span>
+                <span class="sticker">High-fidelity modelling</span>
+                <span class="sticker">Final product design</span>
+                <span class="sticker">Evaluation and final prototype</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Quote -->
+    <section class="section">
+        <div class="site-container">
+            <div class="quote-block max-w-3xl mx-auto">
+                <blockquote class="text-2xl">"Providing a traditional way of learning through a modern and innovative interactive platform."</blockquote>
+                <p class="mt-4 text-panel-text opacity-80">— Design product vision</p>
+                <p class="mt-6 text-panel-text opacity-90 text-sm">Research found that SES stakeholders already value BEAM as a way to stay current on the company's missions and goals, but offering courses alone is not enough. Stakeholders want an interactive experience: an engaging way of connecting with the company's values and goals, not just a repository of information.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design solution -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Design solution</p>
+            <div class="prose-measure">
+                <p class="text-ink-soft">Employees and managers need a BEAM experience that keeps them engaged and active while they absorb meaningful information, a platform that motivates as much as it informs. A more transparent experience creates a learning environment that is comfortable for everyone, but also enjoyable. Personalisation, gamification, and improved navigation form the roots of that engagement.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hypotheses -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Hypotheses and metrics</p>
+            <div class="space-y-6">
+                <div class="card">
+                    <p class="text-ink font-medium mb-2">A guiding tool will help new and existing employees, increasing engagement and improving the learning experience.</p>
+                    <p class="text-ink-soft text-sm"><span class="text-accent-deep font-semibold">Metric:</span> New-employee satisfaction and engagement rates.</p>
+                </div>
+                <div class="card">
+                    <p class="text-ink font-medium mb-2">Simplifying the home page can enhance learning outcomes.</p>
+                    <p class="text-ink-soft text-sm"><span class="text-accent-deep font-semibold">Metric:</span> Conversion rate increase.</p>
+                </div>
+                <div class="card">
+                    <p class="text-ink font-medium mb-2">Remodeling the course catalogue into a more modern version.</p>
+                    <p class="text-ink-soft text-sm"><span class="text-accent-deep font-semibold">Metric:</span> Continuous learning and retention.</p>
+                </div>
+                <div class="card">
+                    <p class="text-ink font-medium mb-2">Integrating a user-centred "My training dashboard" page.</p>
+                    <p class="text-ink-soft text-sm"><span class="text-accent-deep font-semibold">Metric:</span> Progress and performance indicators.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insights -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Research insights</p>
+            <div class="space-y-6">
+                <div class="card">
+                    <span class="text-accent-deep font-semibold text-sm block mb-2">Insight 1</span>
+                    <p class="text-ink-soft">The home page can feel overwhelming and lacking in context. New learners need to understand what BEAM is about immediately. Participants wanted a minimal, visual overview rather than a text-heavy page, with clear learning paths, a content overview, and a touch of friendly competition. Platforms like Coursera and LinkedIn Learning show how a simplified home page can still surface essential material at a glance.</p>
+                </div>
+                <div class="card">
+                    <span class="text-accent-deep font-semibold text-sm block mb-2">Insight 2</span>
+                    <p class="text-ink-soft">Users struggle to navigate BEAM's different pages and often do not know what each one contains, a problem that reduces both unique and one-time users. An exploratory platform offering multiple learning paths, closer to a blog or newspaper interface, would make navigation easier while adding an interactive, customisable layer to how content is presented.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Principles -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">From insights to principles</p>
+            <h2 class="text-2xl font-heading font-medium text-ink mb-8">How do we redesign BEAM to deliver an engaging learning experience through usability, motivation, and interaction?</h2>
+            <div class="space-y-6">
+                <div class="card">
+                    <h3 class="text-xl font-heading font-medium text-ink mb-3">Design for gamification and interaction</h3>
+                    <p class="text-ink-soft mb-4">Participants were motivated by interacting with elements and feeling ownership over their own learning journey, including a more interactive FAQ to reduce repetitive support emails.</p>
+                    <p class="text-ink font-heading italic text-lg border-l-2 border-accent pl-4">"I want to improve and create the FAQ section to reduce the question emails from learners through interactivity."</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-heading font-medium text-ink mb-3">Design for personalisation</h3>
+                    <p class="text-ink-soft mb-4">Personalised content and options were a clear long-term motivator. Participants wanted the platform to adapt to different learning types.</p>
+                    <p class="text-ink font-heading italic text-lg border-l-2 border-accent pl-4">"I want to personalise the learning experience with learning types."</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-heading font-medium text-ink mb-3">Create interconnectivity, not inactivity</h3>
+                    <p class="text-ink-soft mb-4">BEAM users want to build relationships across SES departments and grow their perspective by collaborating with colleagues beyond their own team.</p>
+                    <p class="text-ink font-heading italic text-lg border-l-2 border-accent pl-4">"I want to include a career and learning path to help learners grow within the company."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ideation -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Ideation</p>
+            <div class="prose-measure mb-6">
+                <p class="text-ink-soft">From research findings to constructive design choices: the insights above shaped three design goals that guided the ideation process.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+                <article class="goal-card">
+                    <p class="text-accent-deep font-semibold mb-3 text-xs uppercase tracking-wide">Design goal 1</p>
+                    <h3 class="text-xl font-heading font-medium text-ink mb-3">Interconnectivity</h3>
+                    <p class="text-ink-soft">The redesigned product is a tool that enhances the human relationship. It enables human interactions and co-learning.</p>
+                </article>
+                <article class="goal-card">
+                    <p class="text-accent-deep font-semibold mb-3 text-xs uppercase tracking-wide">Design goal 2</p>
+                    <h3 class="text-xl font-heading font-medium text-ink mb-3">Motivational Learning</h3>
+                    <p class="text-ink-soft">The redesigned product empowers an innovative way of evolving within the company. It is engaging and activating while it maintains an informational character.</p>
+                </article>
+                <article class="goal-card">
+                    <p class="text-accent-deep font-semibold mb-3 text-xs uppercase tracking-wide">Design goal 3</p>
+                    <h3 class="text-xl font-heading font-medium text-ink mb-3">Personalisation</h3>
+                    <p class="text-ink-soft">The redesigned product embraces every learner&rsquo;s personality. It is functional, effective, and usable. It is adapted to user interests, needs, and struggles.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methods -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Methods</p>
+            <div class="prose-measure mb-6">
+                <p class="text-ink-soft">To reach these design goals, ideation moved through the following stages:</p>
+            </div>
+            <ol class="prose-measure space-y-3">
+                <li class="flex items-start gap-3 text-ink-soft">
+                    <span class="text-accent font-semibold">1.</span>
+                    <span>Brainstorming: drafting and rating early ideas.</span>
+                </li>
+                <li class="flex items-start gap-3 text-ink-soft">
+                    <span class="text-accent font-semibold">2.</span>
+                    <span>Free sketching: visualising ideas on paper.</span>
+                </li>
+                <li class="flex items-start gap-3 text-ink-soft">
+                    <span class="text-accent font-semibold">3.</span>
+                    <span>Low-fidelity wireframing: pen and paper, tied to usability features.</span>
+                </li>
+                <li class="flex items-start gap-3 text-ink-soft">
+                    <span class="text-accent font-semibold">4.</span>
+                    <span>Digital wireframing: refining low-fi sketches and gathering feedback.</span>
+                </li>
+                <li class="flex items-start gap-3 text-ink-soft">
+                    <span class="text-accent font-semibold">5.</span>
+                    <span>High-fidelity modelling: focused improvements and changes.</span>
+                </li>
+                <li class="flex items-start gap-3 text-ink-soft">
+                    <span class="text-accent font-semibold">6.</span>
+                    <span>Final product design: testing and evaluation.</span>
+                </li>
+                <li class="flex items-start gap-3 text-ink-soft">
+                    <span class="text-accent font-semibold">7.</span>
+                    <span>Evaluation and final prototype.</span>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- Brainstorming -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Brainstorming</p>
+            <div class="prose-measure">
+                <p class="text-ink-soft">The ideation phase began by connecting design questions to research findings, through creative sessions, brainwriting, concept-making, and rating ideas against how well they fit the research. Design questions anchored each brainwriting session, and the resulting draft ideas were developed to resolve real user needs.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design questions -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Design questions</p>
+            <ul class="prose-measure space-y-3">
+                <li class="flex items-start gap-3 text-ink-soft">
+                    <span class="text-accent mt-1">•</span>
+                    <span>How might we help managers provide employees with friendly competition and room for growth?</span>
+                </li>
+                <li class="flex items-start gap-3 text-ink-soft">
+                    <span class="text-accent mt-1">•</span>
+                    <span>How might we tackle struggles and challenges to improve the overall learning experience?</span>
+                </li>
+                <li class="flex items-start gap-3 text-ink-soft">
+                    <span class="text-accent mt-1">•</span>
+                    <span>How might we enhance the home page design to offer a more engaging experience?</span>
+                </li>
+                <li class="flex items-start gap-3 text-ink-soft">
+                    <span class="text-accent mt-1">•</span>
+                    <span>How can a simpler and faster user experience be created on the course catalogue page?</span>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Creative sessions -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Creative sessions and mind mapping</p>
+            <div class="prose-measure mb-6">
+                <p class="text-ink-soft mb-4">Creative sessions with participants brought valuable, unrestricted ideas to the table. Icebreakers and short breaks helped keep the room comfortable and open. Mind mapping followed, with each design question at the centre and participants building outward, idea by idea, into new concepts tied directly to the research.</p>
+                <p class="text-ink-soft">The final ideation step was dot voting: participants voted for six ideas per brainstorming exercise, and the results were rated against a MoSCoW-style matrix (must have, should have, could have, will not have) to prioritise what would move forward into concept development.</p>
+            </div>
+            <a href="https://www.figma.com/file/E4AvihujIU2AmMlfAYMJ5P/Creative-Ideation-Session?type=whiteboard&amp;node-id=0%3A1&amp;t=eQwuG5BI0TDukUTF-1" target="_blank" rel="noopener noreferrer" class="btn inline-flex">View the ideation stage<span class="sr-only"> (opens in a new tab)</span></a>
+        </div>
+    </section>
+
+    <!-- Concept making -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Concept making</p>
+            <div class="prose-measure mb-8">
+                <p class="text-ink-soft mb-4">The converging process began with design decisions grounded in user interviews, evaluations, and brainstorming with participants. Concepts were developed from the design goals and research findings, aimed at an engaging, motivating learning experience for SES stakeholders. The result was a set of written concept ideas that anchored the ideation work while leaving room for testing and iteration.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6 mb-8">
+                <div class="card">
+                    <span class="tag mb-4 inline-block">Concept</span>
+                    <h3 class="text-xl font-heading font-medium text-ink mb-2">Navigation</h3>
+                    <p class="text-ink-soft text-sm">Making BEAM's structure easier to understand and move through.</p>
+                </div>
+                <div class="card">
+                    <span class="tag mb-4 inline-block">Concept</span>
+                    <h3 class="text-xl font-heading font-medium text-ink mb-2">Gamification</h3>
+                    <p class="text-ink-soft text-sm">Turning progress and achievement into motivation.</p>
+                </div>
+                <div class="card">
+                    <span class="tag mb-4 inline-block">Concept</span>
+                    <h3 class="text-xl font-heading font-medium text-ink mb-2">Personalisation</h3>
+                    <p class="text-ink-soft text-sm">Adapting the experience to each learner's path.</p>
+                </div>
+            </div>
+            <a href="https://drive.google.com/file/d/1CceuQbwDmxbgyp54WmQJo0r41sFLJmJi/view" target="_blank" rel="noopener noreferrer" class="btn inline-flex">View the concepts<span class="sr-only"> (opens in a new tab)</span></a>
+        </div>
+    </section>
+
+    <!-- Free sketching -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Free sketching iteration</p>
+            <div class="prose-measure mb-6">
+                <p class="text-ink-soft">Fast, low-fidelity pencil sketches followed the brainwriting stage: draft models of the four core redesign areas, without yet focusing on usability. These early sketches shaped the layout direction for onboarding, home, course, and dashboard pages. Personalisation anchored the home page in particular, echoing platforms like LinkedIn Learning that give users an immediate sense of their course library and where they stand.</p>
+            </div>
+            <div data-carousel class="mt-10" role="region" aria-roledescription="carousel" aria-label="Free sketches of the redesigned pages">
+                <div class="relative max-w-4xl mx-auto overflow-hidden rounded-lg shadow-md">
+                    <div data-carousel-track tabindex="0" class="flex overflow-x-auto snap-x snap-mandatory no-scrollbar" aria-label="Use the arrow keys to move between images">
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="1 of 4: Layout sketches: sheet 1" data-caption="Layout sketches: sheet 1">
+                        <div class="carousel-stage-paper relative aspect-[4/3]">
+                            <img src="public/images/beam/FreeSketch1.png" alt="Pencil sketches on paper of low-fidelity page layouts, drawn as rows of small screens with crossed boxes for images and bars for text" width="633" height="635" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="2 of 4: Layout sketches: sheet 2" data-caption="Layout sketches: sheet 2">
+                        <div class="carousel-stage-paper relative aspect-[4/3]">
+                            <img src="public/images/beam/FreeSketch2.png" alt="Pencil sketches on paper of page layouts with card grids, lists, and wavy lines standing in for text" width="633" height="635" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="3 of 4: Layout sketches: sheet 3" data-caption="Layout sketches: sheet 3">
+                        <div class="carousel-stage-paper relative aspect-[4/3]">
+                            <img src="public/images/beam/FreeSketch3.png" alt="Pencil sketches on paper of page layouts with sidebars, circular elements, and lists of items" width="631" height="634" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="4 of 4: Layout sketches: sheet 4" data-caption="Layout sketches: sheet 4">
+                        <div class="carousel-stage-paper relative aspect-[4/3]">
+                            <img src="public/images/beam/FreeSketch4.png" alt="Pencil sketches on paper of page layouts including a progress bar with a checklist, large circular images, and buttons" width="632" height="635" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    </div>
+                    <button type="button" data-carousel-prev class="absolute top-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-pill bg-surface text-ink shadow-md transition hover:bg-soft disabled:opacity-40 disabled:cursor-default left-3" aria-label="Previous image"><svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg></button>
+                    <button type="button" data-carousel-next class="absolute top-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-pill bg-surface text-ink shadow-md transition hover:bg-soft disabled:opacity-40 disabled:cursor-default right-3" aria-label="Next image"><svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg></button>
+                </div>
+                <div class="max-w-4xl mx-auto mt-5 flex items-start justify-between gap-4">
+                    <p data-carousel-caption class="text-ink font-medium" aria-live="polite">Layout sketches: sheet 1</p>
+                    <p data-carousel-count class="shrink-0 text-ink-faint text-sm pt-0.5">1 / 4</p>
+                </div>
+                <div class="max-w-4xl mx-auto mt-4 flex flex-wrap items-center gap-2">
+                    <button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-6 bg-accent-deep" aria-label="Go to image 1: Layout sketches: sheet 1" aria-current="true"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 2: Layout sketches: sheet 2"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 3: Layout sketches: sheet 3"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 4: Layout sketches: sheet 4"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Low-fi wireframing -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Low-fidelity wireframing</p>
+            <div class="prose-measure">
+                <p class="text-ink-soft">Moving into wireframing, each screen's content and purpose were spelled out more clearly, guided by four recurring questions: "Should I?", "Can I?", "Is it?", and "Does it?". These steered every iteration towards something usable. Participants tested the paper wireframes directly, without interruption, and their feedback surfaced features worth carrying forward: a recommended-courses section, progress bars, learning material sections, and filtering.</p>
+            </div>
+            <div data-carousel class="mt-10" role="region" aria-roledescription="carousel" aria-label="Low-fidelity wireframes on paper">
+                <div class="relative max-w-4xl mx-auto overflow-hidden rounded-lg shadow-md">
+                    <div data-carousel-track tabindex="0" class="flex overflow-x-auto snap-x snap-mandatory no-scrollbar" aria-label="Use the arrow keys to move between images">
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="1 of 4: Onboarding: sign-up, video, and email flows" data-caption="Onboarding: sign-up, video, and email flows">
+                        <div class="carousel-stage-paper relative aspect-[4/3]">
+                            <img src="public/images/beam/LowFidelity1.png" alt="Pencil wireframes of the onboarding flow: a Get started sign-up form asking for name, email, and password, a video onboarding screen with a tutorial, and a welcome email addressed to George" width="640" height="638" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="2 of 4: Home page, annotated" data-caption="Home page, annotated">
+                        <div class="carousel-stage-paper relative aspect-[4/3]">
+                            <img src="public/images/beam/LowFidelity2.png" alt="Annotated pencil wireframe of the BEAM home page with a logo, a navigation bar, a header title and introduction, a Start button, a row of free courses, and a slider, with blue handwritten notes explaining each part" width="634" height="636" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="3 of 4: Course catalogue, annotated" data-caption="Course catalogue, annotated">
+                        <div class="carousel-stage-paper relative aspect-[4/3]">
+                            <img src="public/images/beam/LowFidelity3.png" alt="Annotated pencil wireframe of the course catalogue with a side menu, a greeting for George, recommended courses, a news section, a featured slider, and a Follow others panel, with blue handwritten notes" width="635" height="636" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    <figure class="shrink-0 w-full snap-center" role="group" aria-roledescription="slide" aria-label="4 of 4: Training dashboard, annotated" data-caption="Training dashboard, annotated">
+                        <div class="carousel-stage-paper relative aspect-[4/3]">
+                            <img src="public/images/beam/LowFidelity4.png" alt="Annotated pencil wireframe of the training dashboard with a news banner, progress and to-do cards, a calendar, and a list of older courses, with blue handwritten notes" width="636" height="636" loading="lazy" class="absolute inset-0 w-full h-full object-contain">
+                        </div>
+                    </figure>
+                    </div>
+                    <button type="button" data-carousel-prev class="absolute top-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-pill bg-surface text-ink shadow-md transition hover:bg-soft disabled:opacity-40 disabled:cursor-default left-3" aria-label="Previous image"><svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg></button>
+                    <button type="button" data-carousel-next class="absolute top-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-pill bg-surface text-ink shadow-md transition hover:bg-soft disabled:opacity-40 disabled:cursor-default right-3" aria-label="Next image"><svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg></button>
+                </div>
+                <div class="max-w-4xl mx-auto mt-5 flex items-start justify-between gap-4">
+                    <p data-carousel-caption class="text-ink font-medium" aria-live="polite">Onboarding: sign-up, video, and email flows</p>
+                    <p data-carousel-count class="shrink-0 text-ink-faint text-sm pt-0.5">1 / 4</p>
+                </div>
+                <div class="max-w-4xl mx-auto mt-4 flex flex-wrap items-center gap-2">
+                    <button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-6 bg-accent-deep" aria-label="Go to image 1: Onboarding: sign-up, video, and email flows" aria-current="true"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 2: Home page, annotated"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 3: Course catalogue, annotated"></button>
+<button type="button" class="carousel-dot h-2.5 rounded-pill transition-all duration-300 w-2.5 bg-line" aria-label="Go to image 4: Training dashboard, annotated"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital wireframing -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Digital wireframing</p>
+            <div class="prose-measure mb-6">
+                <p class="text-ink-soft mb-4">Translating hand-sketched wireframes into Figma was not a direct process. Layout and interaction needed to read clearly on screen, not just on paper. Digital wireframing became a mid-fidelity checkpoint: a chance to catch mismatches and iterate further before moving towards final product decisions.</p>
+                <p class="text-ink-soft">Figma also made it easy to add notes and comments and to share the wireframes for feedback without scheduling meetings. The wireframes were tested by three other members and stakeholders, in grey, white, and black versions as well as coloured frames.</p>
+            </div>
+            <div class="flex flex-wrap gap-3 mb-8">
+                <span class="sticker">Figma</span>
+                <span class="sticker">Low to mid fidelity</span>
+                <span class="sticker">Tested by 3 stakeholders</span>
+                <span class="sticker">Grey, white, black + coloured</span>
+            </div>
+            <div class="rounded-lg overflow-hidden border border-line shadow-sm bg-surface mb-6" style="height: min(75vh, 640px); min-height: 420px;">
+                <iframe class="w-full h-full" src="https://www.figma.com/embed?embed_host=share&amp;url=https%3A%2F%2Fwww.figma.com%2Fdesign%2Fu6iboQ9HSW50gnuBSVxUnb%2FDigital-Wireframing%3Fnode-id%3D0-1%26t%3DS6i3vFyWa4PeiQ2O-1" title="BEAM digital wireframes (live Figma preview)" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <p class="text-ink-faint text-sm mb-6">Live Figma preview. Drag to move around and scroll to zoom. If it doesn't load, open it in Figma instead.</p>
+            <a href="https://www.figma.com/design/u6iboQ9HSW50gnuBSVxUnb/Digital-Wireframing?node-id=0-1&amp;t=S6i3vFyWa4PeiQ2O-1" target="_blank" rel="noopener noreferrer" class="btn inline-flex">Open the wireframes in Figma<span class="sr-only"> (opens in a new tab)</span></a>
+        </div>
+    </section>
+
+    <!-- Mid-fi wireframes -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Mid-fidelity and coloured wireframes</p>
+            <div class="prose-measure">
+                <p class="text-ink-soft">Feedback from daily BEAM users shaped the next round: sessions where each screen was discussed against real preferences and concerns. The result was a set of mid-fi wireframes focused on accessibility and readability, without yet reaching full visual polish. Titles were set at 20px, with body and descriptive text at 16 to 18px. Colour and effects were introduced to test how the experience changed once it started to feel like a real product.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final concept -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Final concept</p>
+            <div class="prose-measure mb-6">
+                <p class="text-ink-soft">Both the target group and the internal team reviewed the low- and mid-fidelity wireframes and weighed in on the final design direction. The result combined ideas and UX findings from every earlier stage, while still leaving room to refine interaction, usability, and accessibility through high-fidelity prototyping.</p>
+            </div>
+            <a href="https://drive.google.com/file/d/1AwFmH6caSw2VKuMS99p74RNJCxP88UQe/view" target="_blank" rel="noopener noreferrer" class="btn inline-flex">View the final concept<span class="sr-only"> (opens in a new tab)</span></a>
+        </div>
+    </section>
+
+    <!-- High-fidelity -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">High-fidelity modelling</p>
+            <div class="prose-measure mb-8">
+                <p class="text-ink-soft">Building on everything learned so far, the high-fidelity design focused on the features most tied to BEAM's user flow and journey:</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="card">
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Onboarding</h3>
+                    <p class="text-ink-soft text-sm">A first look at BEAM's content and traits, with profile and learning customisation.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Home page</h3>
+                    <p class="text-ink-soft text-sm">An introductory hub with navigation to other pages and exploratory learning material.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Course page</h3>
+                    <p class="text-ink-soft text-sm">A digital library combining external and internal SES learning resources.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Training dashboard</h3>
+                    <p class="text-ink-soft text-sm">Progress, goals, and achievements brought together in one place.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Rewarding system</h3>
+                    <p class="text-ink-soft text-sm">Digital badges and achievements tied directly to learning objectives.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-lg font-heading font-medium text-ink mb-2">Interactive chat</h3>
+                    <p class="text-ink-soft text-sm">A space to share experiences with other learners and build social connections.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Evaluation -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Evaluation</p>
+            <div class="prose-measure mb-8">
+                <p class="text-ink-soft">High-fidelity modelling was the final stretch before the product came together, combining stakeholder feedback with the visual concept developed so far. Sessions with the team weighed which features to keep, cut, or refine. Participants responded well to the home page's overview and to the idea of goals, achievements, and quizzes. The live chat was flagged as the hardest feature to implement.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="quote-block">
+                    <blockquote class="text-lg">"Letting users choose their own avatar is very nice to see."</blockquote>
+                    <p class="mt-3 text-panel-text opacity-80 text-sm">— SES stakeholder</p>
+                </div>
+                <div class="quote-block">
+                    <blockquote class="text-lg">"It's nice to see the progress like this, it's a lot better and more engaging."</blockquote>
+                    <p class="mt-3 text-panel-text opacity-80 text-sm">— Team member</p>
+                </div>
+                <div class="quote-block">
+                    <blockquote class="text-lg">"I like the plans and achievements page. If we start implementing the design into BEAM, this would be the first objective."</blockquote>
+                    <p class="mt-3 text-panel-text opacity-80 text-sm">— Manager</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final prototype -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Final prototype</p>
+            <div class="prose-measure mb-8">
+                <p class="text-ink-soft mb-4">The final stage brought the interactive and functional layer together in Figma. Onboarding delivers personalisation and gamification to new learners from the first screen. The home page becomes an efficient way to find material and move through the platform. The course page opens up customisable internal and external learning material that pushes exploration beyond SES itself. The training dashboard gives every learner their own organising space, a modifiable environment built around them.</p>
+                <p class="text-ink-soft">At its core, BEAM is a learning ecosystem built to solve individual learning challenges across SES and create comfort through exploration. Its foremost goal is simple: keep stakeholders from giving up on learning.</p>
+            </div>
+            <div class="aspect-video max-w-4xl mx-auto rounded-lg overflow-hidden shadow-md bg-panel">
+                <iframe class="w-full h-full" src="https://www.youtube-nocookie.com/embed/oq1Er3OOYBU" title="BEAM final prototype walkthrough" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <p class="text-center mt-4 text-sm"><a href="https://youtu.be/oq1Er3OOYBU" target="_blank" rel="noopener noreferrer" class="hover:underline">Watch on YouTube</a></p>
+        </div>
+    </section>
+
+    <!-- Outcome and reflection -->
+    <section id="reflection" class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Outcome and reflection</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-8">What the redesign delivered, and what I took from it</h2>
+            <div class="grid md:grid-cols-2 gap-10 lg:gap-16">
+                <div>
+                    <h3 class="text-xl font-heading font-medium text-ink mb-4">The outcome</h3>
+                    <div class="prose-measure space-y-4">
+                        <p class="text-ink-soft">The project ended with a complete, interactive Figma prototype of BEAM: personalised onboarding, a simpler home page, a more exploratory course catalogue, a training dashboard, a rewards system, and a live chat. Each part traces back to a finding from the research and to one of the three design goals: interconnectivity, motivational learning, and personalisation.</p>
+                        <p class="text-ink-soft">The people who reviewed it responded well. SES stakeholders, team members, and a manager liked the avatars, the clearer view of progress, and the plans and achievements page, which the manager named as the first thing to build if the design is implemented in BEAM. The live chat was flagged as the hardest feature to implement.</p>
+                        <p class="text-ink-soft">SES went on to adjust the new BEAM platform to its own needs and moved forward with a tokenized educational system. The project was graded 7.0 out of 10 as my Bachelor's thesis.</p>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-heading font-medium text-ink mb-4">What I would carry forward</h3>
+                    <ul class="space-y-4">
+                        <li class="card">
+                            <p class="text-ink font-medium mb-1">Start from what learners say, not from what is possible</p>
+                            <p class="text-ink-soft text-sm">The strongest ideas, such as a more interactive FAQ and personalised learning paths, came straight from participants' own words.</p>
+                        </li>
+                        <li class="card">
+                            <p class="text-ink font-medium mb-1">Show work to stakeholders early and often</p>
+                            <p class="text-ink-soft text-sm">Reviewing sketches and wireframes with the target group and the SES team shaped the final direction before anything was polished.</p>
+                        </li>
+                        <li class="card">
+                            <p class="text-ink font-medium mb-1">Weigh ambition against what can be built</p>
+                            <p class="text-ink-soft text-sm">Feedback on the live chat showed that a good idea still needs a realistic path to implementation.</p>
+                        </li>
+                        <li class="card">
+                            <p class="text-ink font-medium mb-1">Test more widely, and with developers</p>
+                            <p class="text-ink-soft text-sm">With more time, I would test with users from other sectors, and check the final functionality of the system together with real developers.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appendix -->
+    <section id="appendix" class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Appendix</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-4">The boards behind the work</h2>
+            <div class="prose-measure">
+                <p class="text-ink-soft">Supporting material from across the process, including the empathize and define phases. Scroll to explore the boards, or open each one at full size.</p>
+            </div>
+        </div>
+
+        <div class="mt-12 space-y-14">
+            <figure>
+                <div class="site-container mb-4 flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
+                    <figcaption>
+                        <p class="text-accent-deep font-semibold text-sm uppercase tracking-wide">Appendix A</p>
+                        <p class="font-heading text-xl text-ink font-medium">Ideation boards</p>
+                        <p class="text-ink-soft text-sm mt-1">Brainwriting sticky notes, the selection of the six best-fitting ideas, and the rating matrix.</p>
+                    </figcaption>
+                    <a href="public/images/beam/Appendix1.png" target="_blank" rel="noopener noreferrer" class="font-medium hover:underline">Open full size<span class="sr-only"> (opens in a new tab)</span> &rarr;</a>
+                </div>
+                <div class="pan-band" data-pan="forward">
+                    <img src="public/images/beam/Appendix1.png" alt="Collage of laptop screens showing ideation boards: rows of yellow sticky notes on purple backgrounds, a green note about selecting six ideas to place into a rating matrix, and a blue rating grid" width="1904" height="700" loading="lazy">
+                </div>
+            </figure>
+
+            <figure>
+                <div class="site-container mb-4 flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
+                    <figcaption>
+                        <p class="text-accent-deep font-semibold text-sm uppercase tracking-wide">Appendix B</p>
+                        <p class="font-heading text-xl text-ink font-medium">Empathize and define boards</p>
+                        <p class="text-ink-soft text-sm mt-1">Personas, user motivations and interests, insights, and the problem statement.</p>
+                    </figcaption>
+                    <a href="public/images/beam/Appendix2.png" target="_blank" rel="noopener noreferrer" class="font-medium hover:underline">Open full size<span class="sr-only"> (opens in a new tab)</span> &rarr;</a>
+                </div>
+                <div class="pan-band" data-pan="reverse">
+                    <img src="public/images/beam/Appendix2.png" alt="Collage of laptop screens showing research boards: persona cards with photos on yellow backgrounds, blue Insights panels, an orange Problem panel, and clusters of purple and green sticky notes" width="1908" height="820" loading="lazy">
+                </div>
+            </figure>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-panel text-panel-text py-12">
+        <div class="site-container">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="font-heading font-medium text-xl mb-4 text-panel-text">Paris Zachariadis</h3>
+                    <p class="text-panel-text opacity-80">Creating meaningful digital experiences through thoughtful design.</p>
+                </div>
+                <div>
+                    <h3 class="font-heading font-medium text-lg mb-4 text-panel-text">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-panel-text opacity-80 hover:opacity-100 transition">Home</a></li>
+                        <li><a href="about.html" class="text-panel-text opacity-80 hover:opacity-100 transition">About</a></li>
+                        <li><a href="resume.html" class="text-panel-text opacity-80 hover:opacity-100 transition">Resume</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-heading font-medium text-lg mb-4 text-panel-text">Connect</h3>
+                    <ul class="space-y-2">
+                        <li><a href="https://www.linkedin.com/in/paris-zachariadis/" target="_blank" rel="noopener noreferrer" class="text-panel-text opacity-80 hover:opacity-100 transition">LinkedIn</a></li>
+                        <li><a href="https://www.linkedin.com/in/paris-zachariadis/" data-m="cGFyaHMxNzdAZ21haWwuY29t" class="text-panel-text opacity-80 hover:opacity-100 transition">Email</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-white/10 text-center">
+                <p class="text-panel-text opacity-70 text-sm">&copy; 2026 Paris Zachariadis. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            mobileMenuButton.setAttribute('aria-expanded', String(!isHidden));
+        });
+        // ---- Carousels (one script serves every [data-carousel] on the page) ----
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+        document.querySelectorAll('[data-carousel]').forEach(carousel => {
+            const track = carousel.querySelector('[data-carousel-track]');
+            const slideEls = Array.from(track.children);
+            const prevBtn = carousel.querySelector('[data-carousel-prev]');
+            const nextBtn = carousel.querySelector('[data-carousel-next]');
+            const captionEl = carousel.querySelector('[data-carousel-caption]');
+            const countEl = carousel.querySelector('[data-carousel-count]');
+            const dotEls = Array.from(carousel.querySelectorAll('.carousel-dot'));
+            let current = 0;
+
+            function goTo(i) {
+                const target = Math.max(0, Math.min(slideEls.length - 1, i));
+                track.scrollTo({ left: target * track.clientWidth, behavior: reduceMotion.matches ? 'auto' : 'smooth' });
+            }
+
+            function update() {
+                current = Math.round(track.scrollLeft / track.clientWidth);
+                captionEl.textContent = slideEls[current].dataset.caption;
+                countEl.textContent = (current + 1) + ' / ' + slideEls.length;
+                prevBtn.disabled = current === 0;
+                nextBtn.disabled = current === slideEls.length - 1;
+                dotEls.forEach((dot, i) => {
+                    const active = i === current;
+                    dot.classList.toggle('w-6', active);
+                    dot.classList.toggle('bg-accent-deep', active);
+                    dot.classList.toggle('w-2.5', !active);
+                    dot.classList.toggle('bg-line', !active);
+                    if (active) { dot.setAttribute('aria-current', 'true'); } else { dot.removeAttribute('aria-current'); }
+                });
+            }
+
+            track.addEventListener('scroll', () => window.requestAnimationFrame(update));
+            prevBtn.addEventListener('click', () => goTo(current - 1));
+            nextBtn.addEventListener('click', () => goTo(current + 1));
+            dotEls.forEach((dot, i) => dot.addEventListener('click', () => goTo(i)));
+            track.addEventListener('keydown', event => {
+                if (event.key === 'ArrowRight') { event.preventDefault(); goTo(current + 1); }
+                if (event.key === 'ArrowLeft') { event.preventDefault(); goTo(current - 1); }
+            });
+            window.addEventListener('resize', () => { track.scrollLeft = current * track.clientWidth; });
+            update();
+        });
+        // ---- Appendix strips: drift sideways as the page scrolls (skipped if the visitor prefers reduced motion) ----
+        const panBands = document.querySelectorAll('[data-pan]');
+        if (panBands.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            panBands.forEach(band => band.classList.add('pan-on'));
+            let panQueued = false;
+            const updatePan = () => {
+                panQueued = false;
+                const vh = window.innerHeight;
+                panBands.forEach(band => {
+                    const img = band.querySelector('img');
+                    const range = Math.max(0, img.offsetWidth - band.clientWidth);
+                    const rect = band.getBoundingClientRect();
+                    // 0 when the strip's top edge reaches the bottom of the screen, 1 when it is 15% from the top
+                    const progress = Math.min(1, Math.max(0, (vh - rect.top) / (vh * 0.85)));
+                    const shift = band.dataset.pan === 'reverse' ? -range * (1 - progress) : -range * progress;
+                    img.style.transform = 'translate3d(' + shift + 'px, 0, 0)';
+                });
+            };
+            const queuePan = () => { if (!panQueued) { panQueued = true; window.requestAnimationFrame(updatePan); } };
+            window.addEventListener('scroll', queuePan, { passive: true });
+            window.addEventListener('resize', queuePan);
+            window.addEventListener('load', queuePan);
+            panBands.forEach(band => band.querySelector('img').addEventListener('load', queuePan));
+            updatePan();
+        }
+    </script>
+</body>
+</html>

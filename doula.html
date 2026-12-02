@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOULA: Redesigning a Maternity App | Paris Zachariadis</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#F6EFE3">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Paris Zachariadis">
+    <meta property="og:title" content="DOULA: Redesigning a Maternity App | Paris Zachariadis">
+    <meta property="og:description" content="Case study: UX and UI redesign of DOULA, a maternity mobile app that helps new mothers track symptoms and understand their pregnancy, designed for the client DTT.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://pariszach.github.io/doula.html">
+    <meta property="og:url" content="https://pariszach.github.io/doula.html">
+    <meta property="og:image" content="https://pariszach.github.io/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="https://pariszach.github.io/og-image.png">
+    <meta name="description" content="Case study: UX and UI redesign of DOULA, a maternity mobile app that helps new mothers track symptoms and understand their pregnancy, designed for the client DTT.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="tailwind.css">
+    <script src="portfolio-game.js" defer></script>
+    <script src="site.js" defer></script>
+</head>
+<body class="bg-canvas text-ink-soft">
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-canvas border-b border-line">
+        <div class="site-container flex items-center justify-between h-16">
+            <a href="index.html" class="font-heading font-medium text-ink text-xl no-underline hover:text-accent-deep transition">Paris Zachariadis</a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="text-ink-soft hover:text-ink transition">Home</a>
+                <a href="about.html" class="text-ink-soft hover:text-ink transition">About</a>
+                <a href="resume.html" class="text-ink-soft hover:text-ink transition">Resume</a>
+                <a href="index.html#contact" class="text-ink-soft hover:text-ink transition">Contact</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-ink-soft hover:text-ink hover:bg-soft transition-colors" aria-label="Toggle menu" aria-controls="mobile-menu" aria-expanded="false">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-canvas border-t border-line">
+            <div class="px-4 py-3 space-y-2">
+                <a href="index.html" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">About</a>
+                <a href="resume.html" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">Resume</a>
+                <a href="index.html#contact" class="block px-3 py-2 text-ink-soft rounded-md hover:bg-soft transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="section bg-surface">
+        <div class="site-container">
+            <a href="index.html#case-studies" class="inline-block mb-8 text-sm no-underline hover:underline">&larr; All case studies</a>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="flex flex-wrap gap-2 mb-5">
+                        <span class="tag">Mobile app</span>
+                        <span class="tag">UX and UI design</span>
+                    </div>
+                    <h1 class="text-4xl md:text-5xl leading-tight font-heading font-medium text-ink mb-6">Redesigning DOULA, a maternity app</h1>
+                    <p class="text-lg text-ink-soft prose-measure">An engaging way for new mothers to learn more about their contractions and other maternity symptoms, without feeling overwhelmed.</p>
+                </div>
+                <div class="flex justify-center">
+                    <div class="overflow-hidden bg-white shadow-lg" style="border-radius: 2.25rem; border: 8px solid var(--color-ink); max-width: 17rem;" data-reveal>
+                        <img src="public/images/doula/DoulaApp2.png" alt="The DOULA welcome screen: an illustration of a pregnant woman with long orange hair and a button that reads 'Let's begin our journey!'" width="780" height="1688" class="block w-full h-auto">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Summary -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-14 pt-10 border-t border-line">
+                <div class="text-sm">
+                    <span class="text-ink-faint block mb-1">Client</span>
+                    <span class="text-ink">DTT</span>
+                </div>
+                <div class="text-sm">
+                    <span class="text-ink-faint block mb-1">Team</span>
+                    <span class="text-ink">1 UX designer, 1 client</span>
+                </div>
+                <div class="text-sm">
+                    <span class="text-ink-faint block mb-1">My role</span>
+                    <span class="text-ink">UX design, UI design, UX research, analysis</span>
+                </div>
+                <div class="text-sm">
+                    <span class="text-ink-faint block mb-1">Tools</span>
+                    <span class="text-ink">FigJam, Figma</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview -->
+    <section class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Overview</p>
+            <div class="grid md:grid-cols-5 gap-10 lg:gap-16">
+                <div class="md:col-span-3 prose-measure space-y-4">
+                    <p class="text-ink-soft">This project is based on an existing maternity mobile application. The client asked me to find a way to redesign the app so it is more engaging and helps new mothers gather more information about their contractions and other maternity symptoms.</p>
+                    <p class="text-ink-soft">New mothers can feel insecure or overwhelmed by the amount of information online, and sometimes they want an answer without having to visit their doctor. The redesigned app offers helpful insights and functions that support new mothers on their journey.</p>
+                </div>
+                <!-- Timeline -->
+                <div class="md:col-span-2">
+                    <h3 class="text-lg font-heading font-medium text-ink mb-4">Timeline</h3>
+                    <ul class="divide-y divide-line border-y border-line text-sm">
+                        <li class="flex justify-between gap-4 py-3"><span class="text-ink">Overall</span><span class="text-ink-soft">2 weeks</span></li>
+                        <li class="flex justify-between gap-4 py-3"><span class="text-ink">Discovery and research</span><span class="text-ink-soft">1+ weeks</span></li>
+                        <li class="flex justify-between gap-4 py-3"><span class="text-ink">Design and testing</span><span class="text-ink-soft">1 week</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My role -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">My role</p>
+            <div class="prose-measure space-y-4">
+                <p class="text-ink-soft">The first step was to understand and find relevant user insights from similar medical mobile applications. After the initial research phase, I visualised the new concept.</p>
+                <p class="text-ink-soft">It was important to give users who download the app a sense of purpose and activation, so they feel connected to it and get a lasting benefit from it.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem and solution -->
+    <section class="section">
+        <div class="site-container">
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="card" data-reveal>
+                    <p class="text-accent-deep font-semibold mb-3 text-sm uppercase tracking-wide">Problem</p>
+                    <p class="text-ink-soft mb-4">An essential problem to solve was personalising the app to each user&rsquo;s goals and motivations. Translating these into a concrete, functional app led to two primary functions: statistics, and a symptom tracker where new mothers can enter their personal experience data.</p>
+                    <p class="text-ink-soft">The goal was a trustworthy environment that brings medical reports and real maternity information together in a single app.</p>
+                </div>
+                <div class="card" data-reveal>
+                    <p class="text-accent-deep font-semibold mb-3 text-sm uppercase tracking-wide">Solution</p>
+                    <p class="text-ink-soft">An easy-to-use application that does not require much technological knowledge from recent mothers. It offers several functions and pages, and the most important are the <strong class="text-ink font-medium">statistics</strong> and the <strong class="text-ink font-medium">symptom tracker</strong>.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- UI design -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">My design process</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-8">UI design</h2>
+            <div class="grid md:grid-cols-2 gap-10 lg:gap-16 mb-14">
+                <div class="prose-measure space-y-4">
+                    <p class="text-ink-soft">Once the user research was completed, I moved on to designing the final screens in Figma. My goal was a visual identity aligned with the original application and with the client&rsquo;s values: a usable, helpful application that guides newly mothers and gives them tips. I also researched existing platforms and apps, and went through my catalogue of references for inspiration.</p>
+                    <p class="text-ink-soft">The final design is customisable and personalised for each user. It is based on the motivations and worries a mother wants to tackle, and may be afraid of researching alone. Design choices are highlighted in the Figma prototype below.</p>
+                </div>
+                <ul class="space-y-4">
+                    <li class="card" data-reveal>
+                        <p class="text-ink font-medium mb-1">Warm and cosy</p>
+                        <p class="text-ink-soft text-sm">The visual style uses warm colours for a humane, cosy feel.</p>
+                    </li>
+                    <li class="card" data-reveal>
+                        <p class="text-ink font-medium mb-1">Built for mobile</p>
+                        <p class="text-ink-soft text-sm">Designed for mobile devices, on iPhone 14 prototyping frames and following the iOS style guide.</p>
+                    </li>
+                </ul>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-x-5 gap-y-10 md:gap-x-8">
+                <figure class="text-center" data-reveal>
+                    <div class="overflow-hidden bg-white shadow-lg mx-auto transition duration-300 hover:-translate-y-1" style="border-radius: 2rem; border: 6px solid var(--color-ink); max-width: 15rem;">
+                        <img src="public/images/doula/Intro3.png" alt="The DOULA welcome screen: a 3D illustration of a pregnant woman who introduces herself as Mary, your personal coach, with a button to turn on the sound" width="780" height="1688" loading="lazy" class="block w-full h-auto">
+                    </div>
+                    <figcaption class="mt-4">
+                        <span class="block text-ink font-medium">Meet Mary</span>
+                        <span class="block text-ink-soft text-sm mt-1">A personal coach welcomes the user and asks to turn on the sound.</span>
+                    </figcaption>
+                </figure>
+                <figure class="text-center md:mt-12" data-reveal>
+                    <div class="overflow-hidden bg-white shadow-lg mx-auto transition duration-300 hover:-translate-y-1" style="border-radius: 2rem; border: 6px solid var(--color-ink); max-width: 15rem;">
+                        <img src="public/images/doula/Intro7.png" alt="The DOULA Upload your music screen with a person sitting cross-legged holding a phone, music type and tone settings, and a paid full version option" width="780" height="1688" loading="lazy" class="block w-full h-auto">
+                    </div>
+                    <figcaption class="mt-4">
+                        <span class="block text-ink font-medium">Your own music</span>
+                        <span class="block text-ink-soft text-sm mt-1">Users can buy the option to upload and play their own music.</span>
+                    </figcaption>
+                </figure>
+                <figure class="text-center" data-reveal>
+                    <div class="overflow-hidden bg-white shadow-lg mx-auto transition duration-300 hover:-translate-y-1" style="border-radius: 2rem; border: 6px solid var(--color-ink); max-width: 15rem;">
+                        <img src="public/images/doula/Information.png" alt="The DOULA Information screen with audio play and pause buttons and three options: Voice, Puff and Rest" width="780" height="1688" loading="lazy" class="block w-full h-auto">
+                    </div>
+                    <figcaption class="mt-4">
+                        <span class="block text-ink font-medium">Guidance</span>
+                        <span class="block text-ink-soft text-sm mt-1">Voice coaching during contractions, a puffing companion, and a rest mode.</span>
+                    </figcaption>
+                </figure>
+                <figure class="text-center md:mt-12" data-reveal>
+                    <div class="overflow-hidden bg-white shadow-lg mx-auto transition duration-300 hover:-translate-y-1" style="border-radius: 2rem; border: 6px solid var(--color-ink); max-width: 15rem;">
+                        <img src="public/images/doula/Statistics.png" alt="The DOULA Statistics screen with two empty charts, waves duration and waves intervals, a reset button and share icons" width="780" height="1688" loading="lazy" class="block w-full h-auto">
+                    </div>
+                    <figcaption class="mt-4">
+                        <span class="block text-ink font-medium">Statistics</span>
+                        <span class="block text-ink-soft text-sm mt-1">Charts of contraction duration and the intervals between them.</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prototype -->
+    <section id="prototype" class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">App prototype</p>
+            <div class="prose-measure mb-8">
+                <p class="text-ink-soft">Explore the DOULA design in Figma. Use the prototype to click through the screens.</p>
+            </div>
+            <div class="max-w-5xl overflow-hidden rounded-lg border border-line bg-surface shadow-md" style="height: 36rem;">
+                <iframe class="w-full h-full" title="DOULA app prototype in Figma" loading="lazy" allowfullscreen src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fdesign%2FpYWSBQbTFURz6PyX3CA32h%2FDTT_MobileApp%3Fnode-id%3D0-1%26t%3DHPwwon5rl2SwT3ap-1"></iframe>
+            </div>
+            <p class="mt-4 text-sm"><a href="https://www.figma.com/design/pYWSBQbTFURz6PyX3CA32h/DTT_MobileApp?node-id=0-1&t=HPwwon5rl2SwT3ap-1" target="_blank" rel="noopener noreferrer" class="hover:underline">Open the prototype in Figma<span class="sr-only"> (opens in a new tab)</span></a></p>
+        </div>
+    </section>
+
+    <!-- Next steps -->
+    <section class="section bg-soft">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Next steps</p>
+            <h2 class="text-3xl font-heading font-medium text-ink mb-8">How I would continue</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="card" data-reveal>
+                    <p class="font-heading text-3xl text-accent-deep mb-3">01</p>
+                    <p class="text-ink-soft">Run more user tests to find even the smallest errors and improve the final design.</p>
+                </div>
+                <div class="card" data-reveal>
+                    <p class="font-heading text-3xl text-accent-deep mb-3">02</p>
+                    <p class="text-ink-soft">Collaborate with more UX designers and researchers to gather more insights and useful opinions.</p>
+                </div>
+                <div class="card" data-reveal>
+                    <p class="font-heading text-3xl text-accent-deep mb-3">03</p>
+                    <p class="text-ink-soft">Develop even more engaging and activating functions and tools in the app, drawing on resourceful material, to provide more maternity solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reflection -->
+    <section id="reflection" class="section">
+        <div class="site-container">
+            <p class="text-accent-deep font-semibold mb-4 text-sm uppercase tracking-wide">Reflection</p>
+            <div class="prose-measure space-y-4">
+                <p class="text-ink-soft">At one point the short deadline made me feel overwhelmed, but I used it to expand the ideas and concepts in my mind. User testing and feedback were crucial in helping me refine or change minor and major details and functions.</p>
+                <p class="text-ink-soft">I learned to prioritise ideas over a single &ldquo;best&rdquo; concept, and to think inside the user&rsquo;s mind and motives. My main question was always: &ldquo;What might a user think when experiencing this feature?&rdquo; That kept me close to my main goal: supporting new mothers with an informational application that is easy to access and has engaging content.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-panel text-panel-text py-12">
+        <div class="site-container">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="font-heading font-medium text-xl mb-4 text-panel-text">Paris Zachariadis</h3>
+                    <p class="text-panel-text opacity-80">Creating meaningful digital experiences through thoughtful design.</p>
+                </div>
+                <div>
+                    <h3 class="font-heading font-medium text-lg mb-4 text-panel-text">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-panel-text opacity-80 hover:opacity-100 transition">Home</a></li>
+                        <li><a href="about.html" class="text-panel-text opacity-80 hover:opacity-100 transition">About</a></li>
+                        <li><a href="resume.html" class="text-panel-text opacity-80 hover:opacity-100 transition">Resume</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-heading font-medium text-lg mb-4 text-panel-text">Connect</h3>
+                    <ul class="space-y-2">
+                        <li><a href="https://www.linkedin.com/in/paris-zachariadis/" target="_blank" rel="noopener noreferrer" class="text-panel-text opacity-80 hover:opacity-100 transition">LinkedIn</a></li>
+                        <li><a href="https://www.linkedin.com/in/paris-zachariadis/" data-m="cGFyaHMxNzdAZ21haWwuY29t" class="text-panel-text opacity-80 hover:opacity-100 transition">Email</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-white/10 text-center">
+                <p class="text-panel-text opacity-70 text-sm">&copy; 2026 Paris Zachariadis. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            mobileMenuButton.setAttribute('aria-expanded', String(!isHidden));
+        });
+
+        // ---- Scroll reveals ----
+        const motionOk = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (motionOk && 'IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+            }, { threshold: 0.15 });
+            document.querySelectorAll('[data-reveal]').forEach((el, i) => {
+                el.classList.add('reveal');
+                el.style.transitionDelay = ((i % 3) * 90) + 'ms';
+                io.observe(el);
+            });
+        }
+    </script>
+</body>
+</html>
